@@ -4,8 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jaeden</title>
-<meta name="claude:search" content="Sitio personal de proyectos: programas para Windows, juegos en pixel art y una web de anime. Se pueden descargar los programas, leer las notas de cada versión, ir a GitHub y donar. Fondo violeta oscuro con un templo en pixel art y dos luchadoras animadas. Portfolio, página de descargas, changelog.">
+<meta name="claude:search" content="Sitio personal de juegos en pixel art y programas para Windows. Cada proyecto tiene su página con capturas, detalles y notas de parches, y los publicados se descargan. Fondo violeta oscuro con un templo en pixel art y dos luchadoras animadas. Portfolio, página de descargas, changelog.">
 <meta name="description" content="Programas para Windows y juegos en pixel art: descargas, novedades y enlaces a GitHub.">
+<meta property="og:title" content="Jaeden: juegos y programas">
+<meta property="og:description" content="Bajate mis juegos y programas, mirá capturas y enterate de qué cambió en cada versión.">
+<meta property="og:image" content="https://valentinmontesdeoca2-spec.github.io/img/portada.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#120d1b">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23281d3d'/%3E%3Cpath fill='%23ff8a4c' d='M1 3h14v2H1zM3 7h10v1H3zM4 5h2v9H4zM10 5h2v9h-2z'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Pixelify+Sans:wght@500;600&display=swap">
@@ -55,10 +59,8 @@ section{padding:clamp(48px,6vw,88px) var(--gap)}
 .top p{color:var(--soft);max-width:60ch}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .card{background:var(--panel);border-radius:14px;overflow:hidden;scroll-margin-top:24px}
-.pic{position:relative;aspect-ratio:16/9;background:#0d0a14;overflow:hidden}
+.pic{display:block;position:relative;aspect-ratio:16/9;background:#0d0a14;overflow:hidden}
 .pic>img:first-child{width:100%;height:100%;object-fit:cover;object-position:top}
-.pic.logo{background:#0b0e14}
-.pic.logo>img{object-fit:contain!important;object-position:center!important;padding:28px}
 .pic .mark{position:absolute;inset:0;margin:auto;width:58%;image-rendering:pixelated}
 .pic .px,.px{image-rendering:pixelated}
 .body{padding:22px 24px 16px;display:grid;gap:14px;align-content:start}
@@ -75,6 +77,27 @@ summary svg{transition:transform .15s}
 details[open]>summary svg{transform:rotate(90deg)}
 details ul{margin:4px 0 14px;padding-left:20px;color:#ddd3e8;display:grid;gap:6px}
 .note{font-size:15px;color:var(--soft);overflow-wrap:anywhere}
+
+[hidden]{display:none!important}
+.log h3 a{text-decoration-color:#6b5790;text-underline-offset:4px}
+#ficha{min-height:100vh;padding-top:28px}
+#ficha .in{display:grid;gap:24px}
+#ficha h1{font-size:clamp(38px,5vw,56px);outline:0}
+#ficha h2{font-size:30px;margin-bottom:12px}
+#ficha .ico{width:80px;height:80px}
+#ficha .st{font-size:16px}
+.back{justify-self:start;display:inline-flex;align-items:center;min-height:44px;color:var(--soft)}
+.lead{font-size:20px;max-width:62ch}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:12px 0}
+figure{margin:0}
+figure:first-child{grid-column:1/-1}
+figure:nth-child(even):last-child{grid-column:1/-1}
+figure img{width:100%;border-radius:12px;border:1px solid var(--line)}
+figcaption{color:var(--soft);font-size:15px;margin-top:8px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:32px 48px;margin:16px 0}
+.cols ul{margin:0;padding-left:20px;display:grid;gap:8px;color:#ddd3e8}
+dl{display:grid;grid-template-columns:auto 1fr;gap:8px 24px;margin:0}
+dt{color:var(--soft)}dd{margin:0;font-weight:500}
 
 #novedades{background:#1c1529}
 .log{list-style:none;margin:0;padding:0}
@@ -119,7 +142,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
   .log .btn{justify-self:start}
 }
 @media(max-width:680px){
-  .grid{grid-template-columns:minmax(0,1fr)}
+  .grid,.shots{grid-template-columns:minmax(0,1fr)}
   .side b{display:none}
   nav{flex:1;justify-content:space-between}nav a{padding:0 8px;font-size:15px}
   .don{align-items:start;padding-bottom:230px}
@@ -143,6 +166,8 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 </header>
 
 <main>
+  <section id="ficha" hidden></section>
+  <div id="portada">
   <section class="hero" id="inicio">
     <div class="scene" role="img" aria-label="Akane y Sumire, las luchadoras de Hellblossom, frente a frente en un templo de noche"><div class="f akane"></div><div class="f sumire"></div></div>
     <div class="hi">
@@ -173,6 +198,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
     </div>
     <img src="img/dragon.png" alt="El dragón de Azhrak" width="160" height="160">
   </div></section>
+  </div>
 </main>
 
 <footer><span>Hecho por Jaeden</span><a href="#inicio">Volver arriba</a></footer>
@@ -189,24 +215,63 @@ const mb = b => (b / 1e6).toLocaleString('es-AR', { maximumFractionDigits: b < 1
 const dia = f => new Date(f + 'T00:00Z').toLocaleDateString('es-AR', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 const enlace = (p, v) => `${GITHUB}/${p.repo}/releases/download/v${encodeURIComponent(v.v)}/${encodeURIComponent(v.archivo)}`;
 
-const tarjeta = p => {
-  const u = p.versiones?.[0];
-  return `<article class="card" id="${p.id}">
-    <div class="pic ${p.ajuste || ''}"><img src="${p.imagen}" alt="" ${p.logo ? 'class="px"' : ''}>${p.logo ? `<img class="mark" src="${p.logo}" alt="">` : ''}</div>
-    <div class="body">
-      <div class="head">${p.icono ? `<img class="ico" src="${p.icono}" alt="">` : ''}<div><h3>${p.nombre}</h3><p class="lema">${p.lema}</p></div><span class="st ${u || p.web ? 'on' : ''}">${u ? 'v' + esc(u.v) : p.estado}</span></div>
-      <p>${p.texto}</p>
-      ${u || p.web ? `<div class="row">
-        ${u ? `<a class="btn fire" href="${enlace(p, u)}">${bajar}Descargar, ${mb(u.bytes)}</a><a class="btn" href="${GITHUB}/${p.repo}">${gh}GitHub</a>` : ''}
-        ${p.web ? `<a class="btn fire" href="${p.web}">Abrir ${p.nombre}</a>` : ''}
-      </div>` : ''}
-      <details><summary>${flecha}Más sobre ${p.nombre}</summary><ul>${p.detalles.map(d => `<li>${d}</li>`).join('')}</ul><p class="note">${p.aviso}</p></details>
-    </div></article>`;
+const cabeza = (p, h) => {
+  const v = p.versiones?.[0].v;
+  return `<div class="head">${p.icono ? `<img class="ico" src="${p.icono}" alt="">` : ''}<div><${h} tabindex="-1">${p.nombre}</${h}><p class="lema">${p.lema}</p></div><span class="st ${v || p.web ? 'on' : ''}">${v ? 'v' + esc(v) : p.estado}</span></div>`;
 };
 
+const bajada = p => {
+  const u = p.versiones?.[0];
+  return (u ? `<a class="btn fire" href="${enlace(p, u)}">${bajar}Descargar, ${mb(u.bytes)}</a>` : '') +
+    (p.web ? `<a class="btn fire" href="${p.web}">Abrir ${p.nombre}</a>` : '');
+};
+
+const botones = p => bajada(p) + (p.repo ? `<a class="btn" href="${GITHUB}/${p.repo}">${gh}GitHub</a>` : '');
+
+const tarjeta = p => `<article class="card">
+    <a class="pic" href="#${p.id}" tabindex="-1" aria-hidden="true"><img src="${p.imagen}" alt="" ${p.logo ? 'class="px"' : ''}>${p.logo ? `<img class="mark" src="${p.logo}" alt="">` : ''}</a>
+    <div class="body">
+      ${cabeza(p, 'h3')}
+      <p>${p.texto}</p>
+      <div class="row">${bajada(p)}<a class="btn" href="#${p.id}" aria-label="Ver más de ${p.nombre}">Ver más</a></div>
+    </div></article>`;
+
 const novedad = ({ p, v }) => `<li><time datetime="${v.fecha}">${dia(v.fecha)}</time>
-  <div><h3>${p.nombre} ${esc(v.v)}</h3><p>${esc(v.notas || 'Sin notas para esta versión.')}</p></div>
+  <div><h3><a href="#${p.id}">${p.nombre} ${esc(v.v)}</a></h3><p>${esc(v.notas || 'Sin notas para esta versión.')}</p></div>
   <a class="btn" href="${enlace(p, v)}" aria-label="Descargar ${p.nombre} ${esc(v.v)}">${bajar}Descargar</a></li>`;
+
+const ficha = p => {
+  const notas = p.versiones || p.avances;
+  return `<div class="in">
+    <a class="back" href="#proyectos">Volver a los proyectos</a>
+    ${cabeza(p, 'h1')}
+    <p class="lead">${p.texto}</p>
+    <div class="row">${botones(p)}</div>
+    <div class="shots">${p.capturas.map(([f, t]) => `<figure><a href="img/capturas/${f}.jpg"><img src="img/capturas/${f}.jpg" alt="${t}"></a><figcaption>${t}</figcaption></figure>`).join('')}</div>
+    <div class="cols">
+      <div><h2>Qué tiene</h2><ul>${p.detalles.map(d => `<li>${d}</li>`).join('')}</ul></div>
+      ${p.controles ? `<div><h2>Controles</h2><dl>${p.controles.map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl></div>` : ''}
+      <div><h2>Para tener en cuenta</h2><p class="note">${p.aviso}</p></div>
+    </div>
+    ${notas ? `<h2>${p.versiones ? 'Notas de parches' : 'Avances'}</h2><ol class="log">${p.versiones
+      ? notas.map(v => novedad({ p, v })).join('')
+      : notas.map(a => `<li><time datetime="${a.fecha}">${dia(a.fecha)}</time><p>${a.notas}</p></li>`).join('')}</ol>` : ''}
+  </div>`;
+};
+
+// La dirección #id de un proyecto muestra su página; cualquier otra, la portada.
+const ver = () => {
+  const id = location.hash.slice(1), p = PROYECTOS.find(p => p.id === id);
+  $('portada').hidden = !!p;
+  $('ficha').hidden = !p;
+  $('ficha').innerHTML = p ? ficha(p) : '';
+  document.title = p ? `${p.nombre}, de Jaeden` : 'Jaeden';
+  return p;
+};
+const ir = () => {
+  if (ver()) { scrollTo({ top: 0, behavior: 'instant' }); $('ficha').querySelector('h1').focus({ preventScroll: true }); }
+  else document.getElementById(location.hash.slice(1))?.scrollIntoView();
+};
 
 const pintar = () => {
   $('lista').innerHTML = PROYECTOS.map(tarjeta).join('');
@@ -221,6 +286,8 @@ $('pagos').innerHTML = DONACIONES.length
   ? DONACIONES.map(d => `<a class="btn fire" href="${d.url}">${d.nombre}</a>`).join('')
   : '<p><b>Las donaciones todavía no están abiertas.</b></p>';
 pintar();
+addEventListener('hashchange', ir);
+if (location.hash) ir();
 
 // Versiones nuevas directo de GitHub; si falla, queda la copia de proyectos.js.
 // shortcut: trae las últimas 30 versiones y GitHub permite 60 consultas por hora por visitante; paginar o cachear si se queda corto.
@@ -235,9 +302,10 @@ Promise.allSettled(PROYECTOS.filter(p => p.repo).map(async p => {
   });
   if (vs.length) p.versiones = vs;
 })).then(() => {
-  const abiertos = [...document.querySelectorAll('.card:has(details[open])')].map(c => c.id);
+  const abierto = $('log').querySelector('details')?.open;
   pintar();
-  abiertos.forEach(id => $(id).querySelector('details').open = true);
+  if (abierto) $('log').querySelector('details').open = true;
+  ver();
 });
 }
 </script>

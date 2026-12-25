@@ -5,6 +5,7 @@ const GITHUB = "https://github.com/valentinmontesdeoca2-spec";
 // Pegá acá tus enlaces para donar, por ejemplo: { nombre: "Cafecito", url: "https://cafecito.app/tu-usuario" }
 const DONACIONES = [];
 
+// "capturas" son archivos de img/capturas con su descripción. "avances" son novedades de un proyecto que todavía no tiene versiones.
 // "repo" es el repositorio público con las descargas: la web lee de ahí las versiones nuevas sola.
 // "versiones" es la copia que se muestra si GitHub no responde. Sus notas reemplazan a las de GitHub para esa versión.
 const PROYECTOS = [
@@ -13,9 +14,17 @@ const PROYECTOS = [
     nombre: "Azhrak",
     lema: "El dragón de cristal",
     estado: "Disponible",
-    imagen: "img/azhrak.jpg",
+    imagen: "img/capturas/azhrak-2.jpg",
     texto: "Un joven dragón despierta en un mundo cubierto de ceniza. Explorá sus regiones salvajes y desafiá a cada guardián.",
     detalles: ["Doce regiones en pixel art, cada una con su guardián", "Zarpazos, rayos y rugidos", "Esencias que hacen más fuerte a tu dragón", "El avance se guarda solo"],
+    capturas: [
+      ["azhrak-1", "Coralis, la costa de corales"],
+      ["azhrak-2", "Prismar, entre cristales"],
+      ["azhrak-3", "Pelea en Ignar, la región volcánica"],
+      ["azhrak-4", "Rugido en el desierto de Dunor"],
+      ["azhrak-5", "Verdal, con la vida, la energía y el minimapa"],
+    ],
+    controles: [["Moverse", "W A S D o las flechas"], ["Correr", "Shift"], ["Zarpazo", "J"], ["Rugido", "K"], ["Rayo", "L"], ["Endurecerse", "Espacio"], ["Pausa", "P"], ["Mapa", "M"]],
     aviso: "Para Windows de 64 bits con teclado, en español. Descomprimí el archivo y abrí Azhrak.exe. Como no está firmado, Windows puede mostrar un aviso. Los gráficos, los textos y el código se hicieron con ayuda de IA.",
     repo: "azhrak-releases",
     versiones: [
@@ -30,8 +39,8 @@ const PROYECTOS = [
     nombre: "Velyra",
     lema: "Centro de seguridad y optimizador para Windows",
     estado: "Disponible",
-    imagen: "img/velyra.svg",
-    ajuste: "logo",
+    imagen: "img/capturas/velyra-inicio.jpg",
+    icono: "img/velyra.svg",
     texto: "Muestra cómo está protegida tu PC, analiza archivos, limpia los que sobran y controla qué programas arrancan con Windows.",
     detalles: [
       "Puntaje de seguridad con lecturas reales de Windows y Microsoft Defender",
@@ -39,6 +48,11 @@ const PROYECTOS = [
       "Cuarentena cifrada, con opción de restaurar",
       "Monitor de procesador, memoria, discos, red y procesos",
       "Se actualiza solo",
+    ],
+    capturas: [
+      ["velyra-inicio", "Resumen con el puntaje de seguridad"],
+      ["velyra-antivirus", "Los distintos tipos de análisis"],
+      ["velyra-monitor", "Monitor del sistema en vivo"],
     ],
     aviso: "Para Windows 10 y 11 de 64 bits. Complementa a Microsoft Defender, no lo reemplaza: no bloquea amenazas en tiempo real. Como no está firmado, Windows puede mostrar un aviso al instalarlo.",
     repo: "velyra-releases",
@@ -61,6 +75,10 @@ const PROYECTOS = [
     imagen: "img/dreamash.jpg",
     texto: "Registrá lo que ves y leés, puntuá, escribí reseñas y descubrí qué mira la comunidad.",
     detalles: ["Listas de anime y manga", "Puntajes y reseñas", "Perfiles para seguir a otras personas"],
+    capturas: [
+      ["dreamash-inicio", "La portada"],
+      ["dreamash-funciones", "Lo que podés hacer con tu lista"],
+    ],
     aviso: "Funciona en el navegador, no hay que instalar nada.",
     web: "https://dreamash.app",
   },
@@ -69,7 +87,7 @@ const PROYECTOS = [
     nombre: "Dibuneko",
     lema: "Dibujo guiado, paso a paso",
     estado: "Próximamente",
-    imagen: "img/dibuneko.jpg",
+    imagen: "img/capturas/dibuneko-hair.jpg",
     icono: "img/dibuneko.svg",
     texto: "Un lienzo para practicar dibujo: seguís las guías trazo por trazo y la app te puntúa los ejercicios.",
     detalles: [
@@ -78,6 +96,12 @@ const PROYECTOS = [
       "Seis pinceles, estabilizador de trazo y simetría",
       "Capas y ajustes de color",
       "Imagen de referencia para calcar o copiar",
+    ],
+    capturas: [
+      ["dibuneko-hair", "Lección de pelo"],
+      ["dibuneko-eye", "Lección de ojo"],
+      ["dibuneko-head", "Lección de cabeza de frente"],
+      ["dibuneko-circle", "Ejercicio de círculos"],
     ],
     aviso: "Para PC. El dibujo se guarda solo y se puede exportar como PNG.",
   },
@@ -90,6 +114,13 @@ const PROYECTOS = [
     logo: "img/hellblossom.png",
     texto: "Akane contra Sumire. Un juego de pelea con el ritmo de los clásicos de los 90, con combos largos y súper ataques propios.",
     detalles: ["Dos luchadoras con golpes, efectos y súper propios", "Dos escenarios animados: el templo y la azotea", "Un jugador contra la máquina"],
+    capturas: [
+      ["hellblossom-templo", "Pelea en el templo"],
+      ["hellblossom-azotea", "La azotea bajo la lluvia"],
+      ["hellblossom-super", "El súper de Akane"],
+      ["hellblossom-luna", "El súper de Sumire"],
+      ["hellblossom-loto", "La flor de loto de Sumire"],
+    ],
     aviso: "El arte y las animaciones todavía pueden cambiar.",
   },
   {
@@ -97,9 +128,18 @@ const PROYECTOS = [
     nombre: "Emite",
     lema: "Transmití a varias plataformas a la vez",
     estado: "En desarrollo",
-    imagen: "img/emite.jpg",
+    imagen: "img/capturas/emite-principal.jpg",
     texto: "Una alternativa liviana a OBS para Windows: codifica una sola vez y envía el directo a todas tus plataformas.",
     detalles: ["Twitch, YouTube, Kick y cualquier destino RTMP", "Escenas con cámara, ventanas, imágenes, texto y chat", "Los chats de tus plataformas, juntos", "Formato vertical para TikTok, Shorts e Instagram"],
+    capturas: [
+      ["emite-principal", "Pantalla principal"],
+      ["emite-ajustes", "Ajustes de captura"],
+      ["emite-compacto", "Ventana chica con el mezclador compacto"],
+    ],
+    avances: [
+      { fecha: "2026-12-21", notas: "Formato vertical para TikTok, Shorts e Instagram.\nSe puede codificar con el procesador además de la placa de video." },
+      { fecha: "2026-12-20", notas: "Escenas armadas con una lista de fuentes que se mueven, giran y recortan.\nLas fuentes se pegan a los bordes y al centro.\nEl chat de Kick se lee en la app, y una fuente nueva muestra los mensajes en el directo.\nMotor de video propio, que se activa desde Ajustes." },
+    ],
     aviso: "Based on Midulive by midudev (https://github.com/midudev/midulive). Licencia GPL-3.0.",
   },
   {
@@ -107,7 +147,7 @@ const PROYECTOS = [
     nombre: "Asset Monitor",
     lema: "Control de marcas en transmisiones en vivo",
     estado: "Uso privado",
-    imagen: "img/asset-monitor.jpg",
+    imagen: "img/capturas/asset-monitor-1.jpg",
     texto: "Mirá varias transmisiones a la vez, capturá cada publicidad cuando aparece y llevá la planilla al día.",
     detalles: [
       "YouTube, Twitch, Huya y Douyu en un mismo panel",
@@ -115,6 +155,11 @@ const PROYECTOS = [
       "Clips con sonido de hasta 10 minutos",
       "Copia el avance directo a Google Sheets",
       "Chat y canales para el equipo",
+    ],
+    capturas: [
+      ["asset-monitor-1", "Varias transmisiones a la vez"],
+      ["asset-monitor-2", "Elegir un cuadro de los últimos 10 segundos"],
+      ["asset-monitor-3", "Un stream ampliado y los demás abajo"],
     ],
     aviso: "Es una herramienta interna de una empresa, por eso no se puede descargar.",
   },
