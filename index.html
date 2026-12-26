@@ -6,8 +6,8 @@
 <title>Jaeden</title>
 <meta name="claude:search" content="Sitio personal de juegos en pixel art y programas para Windows. Cada proyecto tiene su página con capturas, detalles y notas de parches, y los publicados se descargan. Fondo violeta oscuro con un templo en pixel art y dos luchadoras animadas. Portfolio, página de descargas, changelog.">
 <meta name="description" content="Programas para Windows y juegos en pixel art: descargas, novedades y enlaces a GitHub.">
-<meta property="og:title" content="Jaeden: juegos y programas">
-<meta property="og:description" content="Bajate mis juegos y programas, mirá capturas y enterate de qué cambió en cada versión.">
+<meta property="og:title" content="Jaeden: juegos, programas y páginas">
+<meta property="og:description" content="Las aplicaciones, juegos y páginas que voy armando, con capturas y notas de cada versión.">
 <meta property="og:image" content="https://valentinmontesdeoca2-spec.github.io/img/portada.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#120d1b">
@@ -58,7 +58,7 @@ section{padding:clamp(48px,6vw,88px) var(--gap)}
 .top{display:grid;gap:10px;margin-bottom:32px}
 .top p{color:var(--soft);max-width:60ch}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.card{background:var(--panel);border-radius:14px;overflow:hidden;scroll-margin-top:24px}
+.card{position:relative;background:var(--panel);border-radius:14px;overflow:hidden;scroll-margin-top:24px}
 .pic{display:block;position:relative;aspect-ratio:16/9;background:#0d0a14;overflow:hidden}
 .pic>img:first-child{width:100%;height:100%;object-fit:cover;object-position:top}
 .pic .mark{position:absolute;inset:0;margin:auto;width:58%;image-rendering:pixelated}
@@ -70,6 +70,12 @@ section{padding:clamp(48px,6vw,88px) var(--gap)}
 .lema{color:var(--violet);font-weight:500;margin-top:6px}
 .st{flex:none;font-size:14px;font-weight:700;line-height:1.3;padding:5px 10px;border-radius:6px;background:#33264c;color:#dccbff}
 .st.on{background:#4a2616;color:#ffc4a3}
+.tipo{justify-self:start;font-size:15px;font-weight:700;line-height:1.3;padding:6px 12px;border-radius:6px;color:#170f22}
+.tipo.juego{background:#ff9ec4}
+.tipo.programa{background:#c4a8ff}
+.tipo.pagina{background:#86dcd2}
+.card .tipo{position:absolute;top:14px;left:14px}
+#ficha .tipo{margin-bottom:-12px}
 .body>p{color:#ddd3e8}
 details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px;font-weight:700;list-style:none}
 details summary::-webkit-details-marker{display:none}
@@ -171,8 +177,9 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
   <section class="hero" id="inicio">
     <div class="scene" role="img" aria-label="Akane y Sumire, las luchadoras de Hellblossom, frente a frente en un templo de noche"><div class="f akane"></div><div class="f sumire"></div></div>
     <div class="hi">
-      <h1>¡Buenas! Soy Jaeden</h1>
-      <p>Hago juegos y programas, y los voy dejando acá. Bajate el que te guste, chusmeá qué cambió y mirá en qué ando metido ahora.</p>
+      <h1>¡Buenas, soy Jaeden!</h1>
+      <p>Acá vas a encontrar las aplicaciones, juegos y páginas que vaya armando.</p>
+      <p>Muchas gracias por probarlas :D</p>
       <div class="row">
         <a class="btn fire" href="#proyectos">Ver proyectos</a>
         <a class="btn" id="gh"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-.95-2.7-.95-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.77-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.01.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.11.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0"/></svg>GitHub</a>
@@ -181,7 +188,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
   </section>
 
   <section id="proyectos"><div class="in">
-    <div class="top"><h2>Proyectos</h2><p>Lo que ya podés usar y lo que todavía estoy cocinando.</p></div>
+    <div class="top"><h2>Proyectos</h2></div>
     <div class="grid" id="lista"></div>
   </div></section>
 
@@ -215,6 +222,8 @@ const mb = b => (b / 1e6).toLocaleString('es-AR', { maximumFractionDigits: b < 1
 const dia = f => new Date(f + 'T00:00Z').toLocaleDateString('es-AR', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 const enlace = (p, v) => `${GITHUB}/${p.repo}/releases/download/v${encodeURIComponent(v.v)}/${encodeURIComponent(v.archivo)}`;
 
+const tipo = p => `<span class="tipo ${{ Juego: 'juego', Programa: 'programa', Página: 'pagina' }[p.tipo]}">${p.tipo}</span>`;
+
 const cabeza = (p, h) => {
   const v = p.versiones?.[0].v;
   return `<div class="head">${p.icono ? `<img class="ico" src="${p.icono}" alt="">` : ''}<div><${h} tabindex="-1">${p.nombre}</${h}><p class="lema">${p.lema}</p></div><span class="st ${v || p.web ? 'on' : ''}">${v ? 'v' + esc(v) : p.estado}</span></div>`;
@@ -230,6 +239,7 @@ const botones = p => bajada(p) + (p.repo ? `<a class="btn" href="${GITHUB}/${p.r
 
 const tarjeta = p => `<article class="card">
     <a class="pic" href="#${p.id}" tabindex="-1" aria-hidden="true"><img src="${p.imagen}" alt="" ${p.logo ? 'class="px"' : ''}>${p.logo ? `<img class="mark" src="${p.logo}" alt="">` : ''}</a>
+    ${tipo(p)}
     <div class="body">
       ${cabeza(p, 'h3')}
       <p>${p.texto}</p>
@@ -244,6 +254,7 @@ const ficha = p => {
   const notas = p.versiones || p.avances;
   return `<div class="in">
     <a class="back" href="#proyectos">Volver a los proyectos</a>
+    ${tipo(p)}
     ${cabeza(p, 'h1')}
     <p class="lead">${p.texto}</p>
     <div class="row">${botones(p)}</div>

@@ -11,6 +11,7 @@ const DONACIONES = [];
 const PROYECTOS = [
   {
     id: "azhrak",
+    tipo: "Juego",
     nombre: "Azhrak",
     lema: "El dragón de cristal",
     estado: "Disponible",
@@ -36,6 +37,7 @@ const PROYECTOS = [
   },
   {
     id: "velyra",
+    tipo: "Programa",
     nombre: "Velyra",
     lema: "Centro de seguridad y optimizador para Windows",
     estado: "Disponible",
@@ -69,6 +71,7 @@ const PROYECTOS = [
   },
   {
     id: "dreamash",
+    tipo: "Página",
     nombre: "DreamAsh",
     lema: "Tu universo de anime y manga, en comunidad",
     estado: "En línea",
@@ -84,9 +87,10 @@ const PROYECTOS = [
   },
   {
     id: "dibuneko",
+    tipo: "Programa",
     nombre: "Dibuneko",
     lema: "Dibujo guiado, paso a paso",
-    estado: "Próximamente",
+    estado: "Disponible",
     imagen: "img/capturas/dibuneko-hair.jpg",
     icono: "img/dibuneko.svg",
     texto: "Un lienzo para practicar dibujo: seguís las guías trazo por trazo y la app te puntúa los ejercicios.",
@@ -103,17 +107,22 @@ const PROYECTOS = [
       ["dibuneko-head", "Lección de cabeza de frente"],
       ["dibuneko-circle", "Ejercicio de círculos"],
     ],
-    aviso: "Para PC. El dibujo se guarda solo y se puede exportar como PNG.",
+    aviso: "Es una versión temprana, para Windows con Microsoft Edge. Descomprimí el archivo y abrí Dibuneko.exe. Como no está firmado, Windows puede mostrar un aviso. El dibujo se guarda solo y se puede exportar como PNG.",
+    repo: "dibuneko-releases",
+    versiones: [
+      { v: "0.1.0", fecha: "2026-12-26", archivo: "Dibuneko-0.1.0-windows.zip", bytes: 60491, notas: "Primera versión pública, todavía muy temprana.\nTres lecciones paso a paso: cabeza, pelo y ojo.\nEjercicios de líneas, círculos y elipses con puntaje." },
+    ],
   },
   {
     id: "hellblossom",
+    tipo: "Juego",
     nombre: "Hellblossom",
-    lema: "Pelea uno contra uno en pixel art",
+    lema: "Juego de pelea 2D",
     estado: "En desarrollo",
     imagen: "img/azotea.png",
     logo: "img/hellblossom.png",
-    texto: "Akane contra Sumire. Un juego de pelea con el ritmo de los clásicos de los 90, con combos largos y súper ataques propios.",
-    detalles: ["Dos luchadoras con golpes, efectos y súper propios", "Dos escenarios animados: el templo y la azotea", "Un jugador contra la máquina"],
+    texto: "Pixel art con el ritmo de los clásicos de los 90, combos largos y súper ataques. Recién empieza, así que falta bastante.",
+    detalles: ["Golpes, efectos y súper propios para cada personaje", "Dos escenarios animados: el templo y la azotea", "Un jugador contra la máquina"],
     capturas: [
       ["hellblossom-templo", "Pelea en el templo"],
       ["hellblossom-azotea", "La azotea bajo la lluvia"],
@@ -125,6 +134,7 @@ const PROYECTOS = [
   },
   {
     id: "emite",
+    tipo: "Programa",
     nombre: "Emite",
     lema: "Transmití a varias plataformas a la vez",
     estado: "En desarrollo",
@@ -144,6 +154,7 @@ const PROYECTOS = [
   },
   {
     id: "asset-monitor",
+    tipo: "Programa",
     nombre: "Asset Monitor",
     lema: "Control de marcas en transmisiones en vivo",
     estado: "Uso privado",
