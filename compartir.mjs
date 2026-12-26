@@ -9,9 +9,9 @@ for (const p of PROYECTOS) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${p.nombre}, de Jaeden</title>
-<meta name="description" content="${p.lema}">
+<meta name="description" content="${p.lema}: ${p.texto.split(/\.(?:\s|$)/)[0]}">
 <meta property="og:title" content="${p.nombre}">
-<meta property="og:description" content="${p.lema}">
+<meta property="og:description" content="${p.lema}: ${p.texto.split(/\.(?:\s|$)/)[0]}">
 <meta property="og:image" content="${SITIO}/img/tarjetas/${p.id}.jpg">
 <meta property="og:url" content="${SITIO}/${p.id}/">
 <meta name="twitter:card" content="summary_large_image">
