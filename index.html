@@ -124,6 +124,13 @@ nav a[aria-current]{color:var(--ink);box-shadow:inset 0 -3px var(--fire);border-
   .primera h3{font-size:var(--t5)}
 }
 
+/* Detalles a los costados, sólo donde sobra lugar; se acomodan desde el contenido hacia afuera. */
+@media(min-width:1680px){
+  #proyectos,#novedades,#ficha{position:relative}
+  :is(#proyectos,#novedades,#ficha)::before,:is(#proyectos,#novedades,#ficha)::after{content:"";position:absolute;inset:0 auto 0 0;width:calc(50% - 644px);background:url(img/lados.svg) 100% 0/min(100%,320px) auto;pointer-events:none}
+  :is(#proyectos,#novedades,#ficha)::after{inset:0 0 0 auto;background-position:0 -590px}
+}
+
 #novedades{background:var(--panel)}
 .log{list-style:none;margin:0;padding:0}
 .log li{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:8px 28px;padding:22px 0;border-top:1px solid var(--line);align-items:start}
