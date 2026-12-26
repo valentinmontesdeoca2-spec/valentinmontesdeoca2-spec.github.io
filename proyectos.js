@@ -9,7 +9,9 @@ const DONACIONES = [];
 // "capturas" son archivos de img/capturas con su descripción. "avances" son novedades de un proyecto que todavía no tiene versiones.
 // "repo" es el repositorio público con las descargas: la web lee de ahí las versiones nuevas sola.
 // "versiones" es la copia que se muestra si GitHub no responde. Sus notas reemplazan a las de GitHub para esa versión.
-// Cada proyecto usa también img/tarjetas/<id>.jpg (1200x675) y un ícono cuadrado de img/iconos.
+// "recorrido" son las regiones que se ven al bajar en su página: un clip y su primer cuadro por cada una, en img/regiones y en minúscula.
+// Cada proyecto usa también img/tarjetas/<id>.jpg (1200x675), img/clips/<id>.mp4 (el clip corto de la tarjeta) y un ícono cuadrado de img/iconos.
+// El orden importa: el primero es la tarjeta grande y el segundo, la alta.
 // Después de sumar o renombrar un proyecto, corré "node compartir.mjs" para crear su vista previa al compartir.
 const PROYECTOS = [
   {
@@ -28,6 +30,7 @@ const PROYECTOS = [
       ["azhrak-4", "Rugido en el desierto de Dunor"],
       ["azhrak-5", "Verdal, con la vida, la energía y el minimapa"],
     ],
+    recorrido: ["Verdal", "Ambral", "Coralis", "Nevrak", "Umbrar", "Shiran", "Prismar", "Dunor", "Eldrak", "Solfar", "Lodrim", "Ignar"],
     controles: [["Moverse", "W A S D o las flechas"], ["Correr", "Shift"], ["Zarpazo", "J"], ["Rugido", "K"], ["Rayo", "L"], ["Endurecerse", "Espacio"], ["Pausa", "P"], ["Mapa", "M"]],
     aviso: "Para Windows de 64 bits con teclado, en español. Descomprimí el archivo y abrí Azhrak.exe. Como no está firmado, Windows puede mostrar un aviso. Los gráficos, los textos y el código se hicieron con ayuda de IA.",
     repo: "azhrak-releases",
@@ -37,6 +40,24 @@ const PROYECTOS = [
         notas: "Primera versión pública.\nDoce regiones en pixel art, cada una con su guardián.\nEl avance se guarda solo.",
       },
     ],
+  },
+  {
+    id: "hellblossom",
+    icono: "hellblossom.png",
+    tipo: "Juego",
+    nombre: "Hellblossom",
+    lema: "Juego de pelea 2D",
+    estado: "En desarrollo",
+    texto: "Pixel art con el ritmo de los clásicos de los 90, combos largos y súper ataques. Recién empieza, así que falta bastante.",
+    detalles: ["Golpes, efectos y súper propios para cada personaje", "Dos escenarios animados: el templo y la azotea", "Un jugador contra la máquina"],
+    capturas: [
+      ["hellblossom-templo", "Pelea en el templo"],
+      ["hellblossom-azotea", "La azotea bajo la lluvia"],
+      ["hellblossom-super", "El súper de Akane"],
+      ["hellblossom-luna", "El súper de Sumire"],
+      ["hellblossom-loto", "La flor de loto de Sumire"],
+    ],
+    aviso: "El arte y las animaciones todavía pueden cambiar.",
   },
   {
     id: "velyra",
@@ -114,24 +135,6 @@ const PROYECTOS = [
     versiones: [
       { v: "0.1.0", fecha: "2026-12-26", archivo: "Dibuneko-0.1.0-windows.zip", bytes: 60491, notas: "Primera versión pública, todavía muy temprana.\nTres lecciones paso a paso: cabeza, pelo y ojo.\nEjercicios de líneas, círculos y elipses con puntaje." },
     ],
-  },
-  {
-    id: "hellblossom",
-    icono: "hellblossom.png",
-    tipo: "Juego",
-    nombre: "Hellblossom",
-    lema: "Juego de pelea 2D",
-    estado: "En desarrollo",
-    texto: "Pixel art con el ritmo de los clásicos de los 90, combos largos y súper ataques. Recién empieza, así que falta bastante.",
-    detalles: ["Golpes, efectos y súper propios para cada personaje", "Dos escenarios animados: el templo y la azotea", "Un jugador contra la máquina"],
-    capturas: [
-      ["hellblossom-templo", "Pelea en el templo"],
-      ["hellblossom-azotea", "La azotea bajo la lluvia"],
-      ["hellblossom-super", "El súper de Akane"],
-      ["hellblossom-luna", "El súper de Sumire"],
-      ["hellblossom-loto", "La flor de loto de Sumire"],
-    ],
-    aviso: "El arte y las animaciones todavía pueden cambiar.",
   },
   {
     id: "emite",
