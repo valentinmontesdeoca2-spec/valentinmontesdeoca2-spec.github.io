@@ -2,6 +2,7 @@
 
 const SITIO = "https://vjaeden.github.io";
 const GITHUB = "https://github.com/vjaeden";
+const DISCORD = "https://discord.com/users/713277832582922242";
 
 // Pegá acá tus enlaces para donar, por ejemplo: { nombre: "Cafecito", url: "https://cafecito.app/tu-usuario" }
 const DONACIONES = [];

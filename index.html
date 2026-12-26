@@ -307,7 +307,7 @@ footer a{display:inline-flex;align-items:center;gap:8px;min-height:44px}
     </div>
     <div class="t" id="contacto">
       <h2>¿Algo no anda?</h2>
-      <p><span class="fr">Contame qué pasó y en qué proyecto, o dejame una idea</span><span class="fr">Se escribe en GitHub, con una cuenta gratis, y queda a la vista de todos</span></p>
+      <p><span class="fr">Contame qué pasó y en qué proyecto, o dejame una idea</span><span class="fr">Se escribe por Discord, ahí soy itsjaeden</span></p>
       <div class="row"><a class="btn fire" id="reporte">Escribirme</a></div>
     </div>
   </div></section>
@@ -332,7 +332,6 @@ const renglones = t => t.split(/\.(?:\s+|$)|\n+/).filter(r => r.trim())
 const mb = b => (b / 1e6).toLocaleString('es-AR', { maximumFractionDigits: b < 1e7 ? 1 : 0 }) + ' MB';
 const dia = f => new Date(f + 'T00:00Z').toLocaleDateString('es-AR', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 const enlace = (p, v) => `${GITHUB}/${p.repo}/releases/download/v${encodeURIComponent(v.v)}/${encodeURIComponent(v.archivo)}`;
-const reporte = repo => `${GITHUB}/${repo}/issues/new`;
 const icono = p => `<img class="ico" src="img/iconos/${p.icono}" alt="" width="56" height="56">`;
 
 const etiquetas = p => `<div class="tags"><span class="tipo ${{ Juego: 'juego', Programa: 'programa', Página: 'pagina' }[p.tipo]}">${p.tipo}</span>
@@ -390,7 +389,7 @@ const ficha = p => {
     ${novedades(p).length ? `<div class="nov"><h2>Novedades</h2><ol class="log">${novedades(p).map(novedad).join('')}</ol></div>` : ''}
     <div class="fin">
       <a class="sig" href="#${sig.id}">${icono(sig)}<span><small>Siguiente proyecto</small><b class="va">${sig.nombre}</b></span></a>
-      ${p.estado === 'Uso privado' ? '' : `<a class="btn" href="${reporte(p.repo || SITIO.split('/').pop())}">Reportar un problema</a>`}
+      ${p.estado === 'Uso privado' ? '' : `<a class="btn" href="${DISCORD}">Reportar un problema</a>`}
     </div>
   </div>`;
 };
@@ -543,7 +542,7 @@ $('luces').innerHTML = FAROLES.map(([x, y, r], i) => punto('luz', x, y, `--r:${r
   Array.from({ length: 14 }, (_, i) => punto('chispa', 150 + i * 83 % 460, 320 - i * 29 % 90, `--c:${i * 83 % 460 < 200 ? '255 138 74' : '208 138 255'};--d:-${i * 1.3}s`)).join('');
 
 $('gh').href = GITHUB;
-$('reporte').href = reporte(SITIO.split('/').pop());
+$('reporte').href = DISCORD;
 $('pagos').innerHTML = DONACIONES.map(d => `<a class="btn fire" href="${d.url}">${d.nombre}</a>`).join('');
 $('donar').hidden = document.querySelector('nav a[href="#donar"]').hidden = !DONACIONES.length;
 pintar();
