@@ -158,7 +158,7 @@ const PROYECTOS = [
   },
   {
     id: "asset-monitor",
-    icono: "asset-monitor.svg",
+    icono: "asset-monitor.png",
     tipo: "Programa",
     nombre: "Asset Monitor",
     lema: "Control de marcas",
