@@ -15,12 +15,17 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Pixelify+Sans:wght@500;600&display=swap">
 <style>
 /* Seis tamaños de letra para toda la página: --t1 a --t6. La letra pixelada va sólo en --t5 y --t6. */
-:root{color-scheme:dark;--bg:#120d1b;--panel:#1c1529;--line:#3a2d52;--ink:#f3edf9;--text:#ddd3e8;--soft:#bfb2d0;--fire:#ff8a4c;--gap:clamp(16px,3.4vw,48px);--top:64px;
+:root{color-scheme:dark;--bg:#120d1b;--panel:#1c1529;--line:#3a2d52;--ink:#f3edf9;--text:#ddd3e8;--soft:#bfb2d0;--fire:#ff8a4c;--link:#cdb8ff;--gap:clamp(16px,3.4vw,48px);--top:64px;
 --t1:15px;--t2:17px;--t3:20px;--t4:26px;--t5:clamp(32px,3.4vw,42px);--t6:clamp(38px,5vw,60px);--pixel:"Pixelify Sans",Figtree,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:var(--top)}
 body{margin:0;background:var(--bg);color:var(--ink);font:var(--t2)/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
-a{color:inherit}
+a{color:inherit;text-decoration:none}
+/* Los enlaces de texto se distinguen por color, peso y flecha, sin subrayado. */
+.va,.fr a{color:var(--link);font-weight:700}
+.va:hover,.fr a:hover{color:var(--ink)}
+.va::after{content:"";display:inline-block;flex:none;width:.5em;height:.64em;margin-left:.5em;background:currentColor;clip-path:polygon(0 0,100% 50%,0 100%);transition:transform .15s}
+.va:hover::after{transform:translateX(4px)}
 img{max-width:100%;display:block}
 h1,h2,h3{margin:0;text-wrap:balance;line-height:1.15}
 h1,.top h2,.don h2{font-family:var(--pixel);font-weight:600;line-height:1.05}
@@ -49,12 +54,14 @@ nav a:hover{background:var(--panel);color:var(--ink)}
 nav a[aria-current]{color:var(--ink);box-shadow:inset 0 -3px var(--fire);border-radius:0}
 
 .hero{position:relative;height:min(660px,88vh);min-height:560px;overflow:clip;display:flex;align-items:center;padding-block:0;background:#0d0a14}
-.scene{--u:2px;position:absolute;bottom:-40px;left:max(100% - 1376px,min(220px,100% - 1010px));width:calc(688*var(--u));height:calc(384*var(--u));overflow:clip;image-rendering:pixelated}
-/* Capas del escenario de Hellblossom, medidas en píxeles del juego: --u es cuánto mide cada uno en pantalla. */
+.scene{--u:2px;position:absolute;bottom:-40px;left:calc(max(50%,702px) - 1280px);width:calc(1280*var(--u));height:calc(384*var(--u));overflow:clip;image-rendering:pixelated}
+/* Capas del escenario de Hellblossom, medidas en píxeles del juego: --u es cuánto mide cada uno en pantalla.
+   El escenario mide 688 y va centrado, con 296 en espejo a cada lado para llenar pantallas anchas. */
+#luces{position:absolute;top:0;left:calc(296*var(--u))}
 .capa,.niebla{position:absolute;inset:0;background-size:100% 100%}
 .fondo{background-image:url(img/hero/fondo.png);overflow:hidden}
 .frente{background-image:url(img/hero/frente.png)}
-.niebla{inset:auto 0 calc(48*var(--u)) 0;height:calc(130*var(--u));width:calc(1368*var(--u));background-size:calc(680*var(--u)) 100%;animation:pasar 90s linear infinite}
+.niebla{inset:auto 0 calc(48*var(--u)) 0;height:calc(130*var(--u));width:calc(2040*var(--u));background-size:calc(680*var(--u)) 100%;animation:pasar 90s linear infinite}
 .n1{background-image:url(img/hero/niebla1.png)}
 .n2{background-image:url(img/hero/niebla2.png);animation-duration:38s;animation-direction:reverse}
 .fondo .niebla{bottom:calc(84*var(--u));animation-duration:60s;opacity:.7}
@@ -68,15 +75,15 @@ nav a[aria-current]{color:var(--ink);box-shadow:inset 0 -3px var(--fire);border-
 @keyframes flotar{50%{opacity:.9}to{opacity:0;transform:translate(calc(9*var(--u)),calc(-67*var(--u)))}}
 /* Fuera de pantalla no gasta. */
 .quieta *{animation-play-state:paused!important}
-.scene::after{content:"";position:absolute;inset:0 0 0 -2px;background:linear-gradient(90deg,#0d0a14,#0d0a14cc 24%,#0d0a1400 46%)}
+.scene::after{content:"";position:absolute;inset:0 0 0 -2px;background:linear-gradient(90deg,#0d0a14 4%,#0d0a14d9 14%,#0d0a14c4 36%,#0d0a1400 45% 68%,#0d0a14b3 87%,#0d0a14 96%)}
 .f{position:absolute;z-index:1;bottom:46px;width:384px;height:320px;background-size:800% 100%;image-rendering:pixelated;animation:idle 1s steps(8) infinite}
-.akane{left:390px;background-image:url(img/akane.png)}
-.sumire{left:640px;background-image:url(img/sumire.png);transform:scaleX(-1);animation-delay:-.4s}
+.akane{left:calc(50% - 322px);background-image:url(img/akane.png)}
+.sumire{left:calc(50% - 72px);background-image:url(img/sumire.png);transform:scaleX(-1);animation-delay:-.4s}
 @keyframes idle{to{background-position-x:-800%}}
 .hi{position:relative;z-index:2}
-.hi>div{max-width:440px;display:grid;gap:20px}
+.hi>div{max-width:376px;display:grid;gap:20px}
 .hi p{font-size:var(--t3);color:var(--text)}
-.credito{position:absolute;z-index:2;right:var(--gap);top:16px;display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:8px;background:#120d1be6;font-size:var(--t1);font-weight:500;text-underline-offset:4px}
+.credito{position:absolute;z-index:2;right:var(--gap);top:16px;display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:8px;background:#120d1be6;font-size:var(--t1)}
 
 .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:8px 18px;border-radius:8px;border:1px solid #6b5790;background:#120d1b99;color:var(--ink);font:700 var(--t2)/1.2 Figtree,system-ui,sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background-color .15s,border-color .15s}
@@ -127,8 +134,11 @@ nav a[aria-current]{color:var(--ink);box-shadow:inset 0 -3px var(--fire);border-
 /* Detalles a los costados, sólo donde sobra lugar; se acomodan desde el contenido hacia afuera. */
 @media(min-width:1680px){
   #proyectos,#novedades,#ficha{position:relative}
-  :is(#proyectos,#novedades,#ficha)::before,:is(#proyectos,#novedades,#ficha)::after{content:"";position:absolute;inset:0 auto 0 0;width:calc(50% - 644px);background:url(img/lados.svg) 100% 0/min(100%,320px) auto;pointer-events:none}
-  :is(#proyectos,#novedades,#ficha)::after{inset:0 0 0 auto;background-position:0 -590px}
+  :is(#proyectos,#novedades,#ficha)::before,:is(#proyectos,#novedades,#ficha)::after{content:"";position:absolute;inset:0 auto 0 0;width:calc(50% - 644px);background:var(--izq) 100% 0/min(100%,320px) auto;pointer-events:none}
+  :is(#proyectos,#novedades,#ficha)::after{inset:0 0 0 auto;background-image:var(--der);background-position:0 0}
+  #ficha::after{background-position:0 -1600px}
+  #proyectos{--izq:url(img/lados/proyectos-izq.svg);--der:url(img/lados/proyectos-der.svg)}
+  #novedades{--izq:url(img/lados/novedades-izq.svg);--der:url(img/lados/novedades-der.svg)}
 }
 
 #novedades{background:var(--panel)}
@@ -136,7 +146,6 @@ nav a[aria-current]{color:var(--ink);box-shadow:inset 0 -3px var(--fire);border-
 .log li{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:8px 28px;padding:22px 0;border-top:1px solid var(--line);align-items:start}
 time{color:var(--soft)}
 .log h3{font-size:var(--t3);line-height:1.3}
-.log h3 a{text-decoration-color:#6b5790;text-underline-offset:4px}
 .log p{color:var(--text);margin-top:8px;max-width:64ch}
 details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px;font-weight:700;list-style:none}
 details summary::-webkit-details-marker{display:none}
@@ -155,7 +164,9 @@ details[open]>summary svg{transform:rotate(90deg)}
 #ficha .tags{justify-content:start;gap:16px}
 #ficha .ico{width:80px;height:80px}
 #ficha .lema{font-size:var(--t3)}
-.back{justify-self:start;display:inline-flex;align-items:center;min-height:44px;color:var(--soft)}
+.back::after{order:-1;margin:0 .5em 0 0;rotate:180deg}
+.back:hover::after{transform:translateX(4px)}
+.back{justify-self:start;display:inline-flex;align-items:center;min-height:44px}
 .lead{font-size:var(--t3);max-width:62ch}
 .baja{display:grid;gap:10px}
 .aviso{background:var(--panel);border-left:3px solid var(--fire);border-radius:0 12px 12px 0;padding:18px 24px;max-width:760px}
@@ -188,7 +199,7 @@ dt{color:var(--soft)}dd{margin:0;font-weight:500}
 .fin{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;border-top:1px solid var(--line);padding-top:28px}
 .sig{display:flex;align-items:center;gap:16px;text-decoration:none;border-radius:12px}
 .sig small{display:block;font-size:var(--t1);color:var(--soft)}
-.sig b{font-size:var(--t4);line-height:1.2;text-decoration:underline;text-decoration-color:#6b5790;text-underline-offset:5px}
+.sig b{font-size:var(--t4);line-height:1.2}
 
 dialog{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#0a0710f5;color:var(--ink)}
 dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
@@ -203,7 +214,7 @@ footer a{display:inline-flex;align-items:center;gap:8px;min-height:44px}
 
 @media(max-width:1023px){
   .hero{height:auto;min-height:0;display:block;padding:524px var(--gap) 44px}
-  .scene{top:-240px;bottom:auto;left:calc(50% - 694px)}
+  .scene{top:-240px;bottom:auto;left:calc(50% - 1286px)}
   .scene::after{background:linear-gradient(#0d0a1400 86%,#0d0a14)}
   .hi>div{max-width:620px}
 }
@@ -213,8 +224,8 @@ footer a{display:inline-flex;align-items:center;gap:8px;min-height:44px}
 }
 @media(max-width:688px){
   .hero{padding-top:376px}
-  .scene{--u:1px;top:-24px;left:calc(50% - 347px)}
-  .f{width:192px;height:160px;bottom:22px}.akane{left:200px}.sumire{left:306px}
+  .scene{--u:1px;top:-24px;left:calc(50% - 643px)}
+  .f{width:192px;height:160px;bottom:22px}.akane{left:calc(50% - 153px)}.sumire{left:calc(50% - 47px)}
   .grid,.shots{grid-template-columns:minmax(0,1fr)}
   .grid{gap:16px}
   .bar .in{gap:4px}
@@ -275,7 +286,7 @@ footer a{display:inline-flex;align-items:center;gap:8px;min-height:44px}
         <a class="btn" href="#azhrak">Jugar a Azhrak</a>
       </div>
     </div></div>
-    <a class="credito" href="#hellblossom">Hellblossom, en desarrollo</a>
+    <a class="credito va" href="#hellblossom">Hellblossom, en desarrollo</a>
   </section>
 
   <section id="proyectos"><div class="in">
@@ -303,7 +314,7 @@ footer a{display:inline-flex;align-items:center;gap:8px;min-height:44px}
   </div>
 </main>
 
-<footer><div class="in"><span>Hecho por Jaeden</span><a id="gh"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-.95-2.7-.95-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.77-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.01.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.11.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0"/></svg>GitHub</a><a href="#inicio">Volver al inicio</a></div></footer>
+<footer><div class="in"><span>Hecho por Jaeden</span><a class="va" id="gh"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-.95-2.7-.95-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.77-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.01.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.11.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0"/></svg>GitHub</a><a class="va" href="#inicio">Volver al inicio</a></div></footer>
 
 <dialog id="visor" aria-label="Captura ampliada"><img alt=""><div><button class="btn" data-paso="-1">Anterior</button><p></p><button class="btn" data-paso="1">Siguiente</button><button class="btn fire" data-cerrar>Cerrar</button></div></dialog>
 
@@ -350,7 +361,7 @@ const tarjeta = (p, i) => `<article class="card ${filtro ? '' : ['primera', 'seg
 const novedad = ({ p, v }) => {
   const actual = v === p.versiones?.[0];
   return `<li><time datetime="${v.fecha}">${dia(v.fecha)}</time>
-  <div><h3><a href="#${p.id}">${p.nombre} ${esc(v.v || '')}</a></h3><p>${renglones(esc(v.notas || 'Sin notas para esta versión'))}</p></div>
+  <div><h3><a class="va" href="#${p.id}">${p.nombre} ${esc(v.v || '')}</a></h3><p>${renglones(esc(v.notas || 'Sin notas para esta versión'))}</p></div>
   ${v.archivo ? `<a class="btn ${actual ? 'fire' : ''}" href="${enlace(p, v)}" aria-label="Descargar ${p.nombre} ${esc(v.v)}">${actual ? bajar + 'Descargar' : 'Versión anterior'}</a>` : ''}</li>`;
 };
 const novedades = p => (p.versiones || p.avances || []).map(v => ({ p, v }));
@@ -364,7 +375,7 @@ const recorrido = regiones => `<div class="viaje" style="--n:${regiones.length}"
 const ficha = p => {
   const sig = PROYECTOS[(PROYECTOS.indexOf(p) + 1) % PROYECTOS.length];
   return `<div class="in">
-    <a class="back" href="#proyectos">Volver a los proyectos</a>
+    <a class="back va" href="#proyectos">Volver a los proyectos</a>
     ${etiquetas(p)}
     ${cabeza(p, 'h1')}
     <p class="lead">${renglones(p.texto)}</p>
@@ -378,7 +389,7 @@ const ficha = p => {
     </div>
     ${novedades(p).length ? `<div class="nov"><h2>Novedades</h2><ol class="log">${novedades(p).map(novedad).join('')}</ol></div>` : ''}
     <div class="fin">
-      <a class="sig" href="#${sig.id}">${icono(sig)}<span><small>Siguiente proyecto</small><b>${sig.nombre}</b></span></a>
+      <a class="sig" href="#${sig.id}">${icono(sig)}<span><small>Siguiente proyecto</small><b class="va">${sig.nombre}</b></span></a>
       ${p.estado === 'Uso privado' ? '' : `<a class="btn" href="${reporte(p.repo || SITIO.split('/').pop())}">Reportar un problema</a>`}
     </div>
   </div>`;
@@ -391,6 +402,7 @@ const ver = () => {
   const p = elegido();
   $('portada').hidden = !!p;
   $('ficha').hidden = !p;
+  if (p) for (const l of ['--izq', '--der']) $('ficha').style.setProperty(l, `url(img/lados/${p.id}.svg)`);
   $('ficha').innerHTML = p ? ficha(p) : '';
   region = -1;
   viajar();

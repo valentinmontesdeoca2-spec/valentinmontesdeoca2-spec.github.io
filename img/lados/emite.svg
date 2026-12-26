@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="3200" shape-rendering="crispEdges"><style>g{opacity:.42}.d{opacity:.3;animation:t 4s steps(6) infinite}@keyframes t{50%{opacity:.95}}.i{animation:f 7s steps(4) infinite}@keyframes f{50%{transform:translateY(-8px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g class="i" style="animation-delay:-0.0s"><path fill="#ff9ec4" transform="translate(148 70)scale(5)" d="M3 0h2v1h-2zM2 1h4v1h-4zM2 2h4v1h-4zM2 3h4v1h-4zM0 4h1v1h-1zM2 4h4v1h-4zM7 4h1v1h-1zM0 5h1v1h-1zM3 5h2v1h-2zM7 5h1v1h-1zM1 6h2v1h-2zM5 6h2v1h-2zM2 7h4v1h-4zM3 8h2v1h-2zM2 9h4v1h-4z"/></g>
+<g class="i" style="animation-delay:-1.7s"><path fill="#ff8a4c" transform="translate(196 180)scale(4)" d="M0 0h3v1h-3zM0 1h5v1h-5zM0 2h7v1h-7zM0 3h8v1h-8zM0 4h7v1h-7zM0 5h5v1h-5zM0 6h3v1h-3z"/></g>
+<g class="i" style="animation-delay:-3.4s"><path fill="#b18cff" transform="translate(56 291)scale(4)" d="M9 0h1v1h-1zM0 1h7v1h-7zM8 1h2v1h-2zM0 2h1v1h-1zM6 2h4v1h-4zM0 3h1v1h-1zM2 3h1v1h-1zM6 3h4v1h-4zM0 4h1v1h-1zM6 4h4v1h-4zM0 5h7v1h-7zM8 5h2v1h-2zM9 6h1v1h-1z"/></g>
+<g class="i" style="animation-delay:-5.1s"><path fill="#8fe0b4" transform="translate(128 402)scale(5)" d="M0 0h1v1h-1zM8 0h1v1h-1zM0 1h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM8 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM8 4h1v1h-1zM4 5h1v1h-1zM3 6h3v1h-3zM2 7h5v1h-5z"/></g>
+<g class="i" style="animation-delay:-6.8s"><path fill="#8fe0b4" transform="translate(228 512)scale(4)" d="M1 0h8v1h-8zM0 1h10v1h-10zM0 2h1v1h-1zM2 2h6v1h-6zM9 2h1v1h-1zM0 3h10v1h-10zM0 4h2v1h-2zM3 4h1v1h-1zM6 4h1v1h-1zM8 4h2v1h-2zM0 5h10v1h-10zM1 6h8v1h-8zM2 7h2v1h-2zM2 8h1v1h-1z"/></g>
+<g class="i" style="animation-delay:-1.5s"><path fill="#b18cff" transform="translate(28 623)scale(4)" d="M2 0h2v1h-2zM8 0h2v1h-2zM1 1h10v1h-10zM0 2h2v1h-2zM3 2h6v1h-6zM10 2h2v1h-2zM0 3h1v1h-1zM4 3h4v1h-4zM9 3h1v1h-1zM11 3h1v1h-1zM0 4h2v1h-2zM3 4h6v1h-6zM10 4h2v1h-2zM0 5h12v1h-12zM0 6h3v1h-3zM9 6h3v1h-3zM1 7h1v1h-1zM10 7h1v1h-1z"/></g>
+<g class="i" style="animation-delay:-3.2s"><path fill="#b18cff" transform="translate(148 734)scale(5)" d="M5 0h1v1h-1zM3 1h2v1h-2zM6 1h2v1h-2zM1 2h2v1h-2zM8 2h2v1h-2zM0 3h1v1h-1zM2 3h2v1h-2zM7 3h2v1h-2zM10 3h1v1h-1zM0 4h1v1h-1zM4 4h3v1h-3zM10 4h1v1h-1zM0 5h1v1h-1zM5 5h1v1h-1zM10 5h1v1h-1zM1 6h2v1h-2zM5 6h1v1h-1zM8 6h2v1h-2zM3 7h1v1h-1zM5 7h1v1h-1zM7 7h2v1h-2zM4 8h3v1h-3z"/></g>
+<g class="i" style="animation-delay:-4.9s"><path fill="#9cc8ff" transform="translate(196 845)scale(4)" d="M2 0h5v1h-5zM1 1h1v1h-1zM7 1h1v1h-1zM0 2h1v1h-1zM4 2h1v1h-1zM8 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM8 3h1v1h-1zM0 4h1v1h-1zM4 4h3v1h-3zM8 4h1v1h-1zM0 5h1v1h-1zM8 5h1v1h-1zM0 6h1v1h-1zM8 6h1v1h-1zM1 7h1v1h-1zM7 7h1v1h-1zM2 8h5v1h-5z"/></g>
+<g class="i" style="animation-delay:-6.6s"><path fill="#8fe0b4" transform="translate(56 955)scale(4)" d="M0 0h11v1h-11zM0 1h2v1h-2zM9 1h2v1h-2zM0 2h1v1h-1zM2 2h2v1h-2zM7 2h2v1h-2zM10 2h1v1h-1zM0 3h1v1h-1zM4 3h3v1h-3zM10 3h1v1h-1zM0 4h1v1h-1zM10 4h1v1h-1zM0 5h1v1h-1zM10 5h1v1h-1zM0 6h11v1h-11z"/></g>
+<g class="i" style="animation-delay:-1.3s"><path fill="#ffcf6b" transform="translate(128 1066)scale(5)" d="M5 0h1v1h-1zM4 1h3v1h-3zM4 2h3v1h-3zM0 3h11v1h-11zM1 4h9v1h-9zM2 5h7v1h-7zM2 6h7v1h-7zM1 7h4v1h-4zM6 7h4v1h-4zM1 8h2v1h-2zM8 8h2v1h-2z"/></g>
+<g class="i" style="animation-delay:-3.0s"><path fill="#ff9ec4" transform="translate(228 1177)scale(4)" d="M0 0h1v1h-1zM4 0h1v1h-1zM8 0h1v1h-1zM0 1h1v1h-1zM4 1h1v1h-1zM8 1h1v1h-1zM0 2h2v1h-2zM4 2h2v1h-2zM8 2h1v1h-1zM1 3h1v1h-1zM5 3h1v1h-1zM8 3h1v1h-1zM1 4h2v1h-2zM5 4h2v1h-2zM8 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1zM2 6h2v1h-2zM6 6h2v1h-2zM3 7h1v1h-1zM7 7h1v1h-1z"/></g>
+<g class="i" style="animation-delay:-4.7s"><path fill="#b18cff" transform="translate(28 1287)scale(4)" d="M3 0h5v1h-5zM1 1h8v1h-8zM0 2h2v1h-2zM3 2h2v1h-2zM6 2h4v1h-4zM0 3h10v1h-10zM0 4h1v1h-1zM2 4h7v1h-7zM0 5h5v1h-5zM7 5h2v1h-2zM0 6h2v1h-2zM3 6h3v1h-3zM1 7h8v1h-8zM3 8h5v1h-5z"/></g>
+<g class="i" style="animation-delay:-6.4s"><path fill="#ff8a4c" transform="translate(148 1398)scale(5)" d="M3 0h2v1h-2zM1 1h6v1h-6zM0 2h8v1h-8zM0 3h1v1h-1zM2 3h4v1h-4zM7 3h1v1h-1zM0 4h1v1h-1zM2 4h4v1h-4zM7 4h1v1h-1zM0 5h1v1h-1zM2 5h4v1h-4zM7 5h1v1h-1zM0 6h8v1h-8zM1 7h6v1h-6zM3 8h2v1h-2zM3 9h2v1h-2z"/></g>
+<g class="i" style="animation-delay:-1.1s"><path fill="#9cc8ff" transform="translate(196 1509)scale(4)" d="M2 0h4v1h-4zM1 1h2v1h-2zM5 1h2v1h-2zM0 2h2v1h-2zM6 2h2v1h-2zM0 3h1v1h-1zM7 3h1v1h-1zM0 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM5 5h2v1h-2zM2 6h6v1h-6zM6 7h3v1h-3zM7 8h3v1h-3zM8 9h2v1h-2z"/></g>
+<g class="i" style="animation-delay:-2.8s"><path fill="#ff8a4c" transform="translate(56 1620)scale(4)" d="M0 0h3v1h-3zM0 1h5v1h-5zM0 2h7v1h-7zM0 3h8v1h-8zM0 4h7v1h-7zM0 5h5v1h-5zM0 6h3v1h-3z"/></g>
+<g class="i" style="animation-delay:-4.5s"><path fill="#8fe0b4" transform="translate(128 1730)scale(5)" d="M0 0h1v1h-1zM8 0h1v1h-1zM0 1h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM8 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM8 4h1v1h-1zM4 5h1v1h-1zM3 6h3v1h-3zM2 7h5v1h-5z"/></g>
+<g class="i" style="animation-delay:-6.2s"><path fill="#b18cff" transform="translate(228 1841)scale(4)" d="M2 0h2v1h-2zM8 0h2v1h-2zM1 1h10v1h-10zM0 2h2v1h-2zM3 2h6v1h-6zM10 2h2v1h-2zM0 3h1v1h-1zM4 3h4v1h-4zM9 3h1v1h-1zM11 3h1v1h-1zM0 4h2v1h-2zM3 4h6v1h-6zM10 4h2v1h-2zM0 5h12v1h-12zM0 6h3v1h-3zM9 6h3v1h-3zM1 7h1v1h-1zM10 7h1v1h-1z"/></g>
+<g class="i" style="animation-delay:-0.9s"><path fill="#ff9ec4" transform="translate(28 1952)scale(4)" d="M3 0h2v1h-2zM2 1h4v1h-4zM2 2h4v1h-4zM2 3h4v1h-4zM0 4h1v1h-1zM2 4h4v1h-4zM7 4h1v1h-1zM0 5h1v1h-1zM3 5h2v1h-2zM7 5h1v1h-1zM1 6h2v1h-2zM5 6h2v1h-2zM2 7h4v1h-4zM3 8h2v1h-2zM2 9h4v1h-4z"/></g>
+<g class="i" style="animation-delay:-2.6s"><path fill="#b18cff" transform="translate(148 2062)scale(5)" d="M9 0h1v1h-1zM0 1h7v1h-7zM8 1h2v1h-2zM0 2h1v1h-1zM6 2h4v1h-4zM0 3h1v1h-1zM2 3h1v1h-1zM6 3h4v1h-4zM0 4h1v1h-1zM6 4h4v1h-4zM0 5h7v1h-7zM8 5h2v1h-2zM9 6h1v1h-1z"/></g>
+<g class="i" style="animation-delay:-4.3s"><path fill="#8fe0b4" transform="translate(196 2173)scale(4)" d="M1 0h8v1h-8zM0 1h10v1h-10zM0 2h1v1h-1zM2 2h6v1h-6zM9 2h1v1h-1zM0 3h10v1h-10zM0 4h2v1h-2zM3 4h1v1h-1zM6 4h1v1h-1zM8 4h2v1h-2zM0 5h10v1h-10zM1 6h8v1h-8zM2 7h2v1h-2zM2 8h1v1h-1z"/></g>
+<g class="i" style="animation-delay:-6.0s"><path fill="#ffcf6b" transform="translate(56 2284)scale(4)" d="M4 0h1v1h-1zM2 1h5v1h-5zM1 2h7v1h-7zM1 3h7v1h-7zM1 4h7v1h-7zM1 5h7v1h-7zM0 6h9v1h-9zM3 8h3v1h-3z"/></g>
+<g class="i" style="animation-delay:-0.7s"><path fill="#9cc8ff" transform="translate(128 2395)scale(5)" d="M8 0h2v1h-2zM7 1h3v1h-3zM6 2h3v1h-3zM5 3h3v1h-3zM0 4h1v1h-1zM4 4h3v1h-3zM0 5h2v1h-2zM3 5h3v1h-3zM1 6h4v1h-4zM2 7h3v1h-3zM1 8h2v1h-2zM4 8h2v1h-2zM0 9h2v1h-2z"/></g>
+<g class="i" style="animation-delay:-2.4s"><path fill="#b18cff" transform="translate(228 2505)scale(4)" d="M2 0h1v1h-1zM7 0h1v1h-1zM3 1h1v1h-1zM6 1h1v1h-1zM0 2h10v1h-10zM0 3h1v1h-1zM7 3h1v1h-1zM9 3h1v1h-1zM0 4h1v1h-1zM7 4h3v1h-3zM0 5h1v1h-1zM7 5h1v1h-1zM9 5h1v1h-1zM0 6h1v1h-1zM7 6h3v1h-3zM0 7h10v1h-10zM1 8h2v1h-2zM7 8h2v1h-2z"/></g>
+<g class="i" style="animation-delay:-4.1s"><path fill="#ff9ec4" transform="translate(28 2616)scale(4)" d="M1 0h2v1h-2zM4 0h2v1h-2zM0 1h7v1h-7zM0 2h7v1h-7zM1 3h5v1h-5zM2 4h3v1h-3zM3 5h1v1h-1z"/></g>
+<g class="i" style="animation-delay:-5.8s"><path fill="#9cc8ff" transform="translate(148 2727)scale(5)" d="M3 0h5v1h-5zM1 1h2v1h-2zM8 1h2v1h-2zM0 2h2v1h-2zM4 2h3v1h-3zM9 2h2v1h-2zM0 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM10 3h1v1h-1zM0 4h2v1h-2zM4 4h3v1h-3zM9 4h2v1h-2zM1 5h2v1h-2zM8 5h2v1h-2zM3 6h5v1h-5z"/></g>
+<g class="i" style="animation-delay:-0.5s"><path fill="#9cc8ff" transform="translate(196 2837)scale(4)" d="M0 0h1v1h-1zM0 1h2v1h-2zM0 2h3v1h-3zM0 3h4v1h-4zM0 4h5v1h-5zM0 5h6v1h-6zM0 6h3v1h-3zM0 7h1v1h-1zM2 7h2v1h-2zM3 8h2v1h-2z"/></g>
+<g class="i" style="animation-delay:-2.2s"><path fill="#ffcf6b" transform="translate(56 2948)scale(4)" d="M0 0h1v1h-1zM8 0h1v1h-1zM0 1h2v1h-2zM7 1h2v1h-2zM0 2h9v1h-9zM0 3h9v1h-9zM0 4h2v1h-2zM3 4h3v1h-3zM7 4h2v1h-2zM0 5h9v1h-9zM0 6h4v1h-4zM5 6h4v1h-4zM1 7h3v1h-3zM5 7h3v1h-3zM2 8h5v1h-5z"/></g>
+<g class="i" style="animation-delay:-3.9s"><path fill="#ff9ec4" transform="translate(128 3059)scale(5)" d="M3 0h3v1h-3zM3 1h3v1h-3zM0 2h2v1h-2zM3 2h3v1h-3zM7 2h2v1h-2zM0 3h4v1h-4zM5 3h4v1h-4zM1 4h2v1h-2zM6 4h2v1h-2zM2 5h2v1h-2zM5 5h2v1h-2zM1 6h7v1h-7zM1 7h3v1h-3zM5 7h3v1h-3zM2 8h1v1h-1zM6 8h1v1h-1z"/></g>
+<path class="d" style="animation-delay:-3.1s" fill="#ff9ec4" d="M280 124h4v4h4v4h-4v4h-4v-4h-4v-4h4z"/>
+<path class="d" style="animation-delay:-3.6s" fill="#b18cff" d="M132 2664h4v4h-4z"/>
+<path class="d" style="animation-delay:-3.5s" fill="#ff9ec4" d="M64 1528h4v4h-4z"/>
+<path class="d" style="animation-delay:-0.7s" fill="#ff8a4c" d="M116 1676h4v4h-4z"/>
+<path class="d" style="animation-delay:-0.6s" fill="#b18cff" d="M208 660h4v4h4v4h-4v4h-4v-4h-4v-4h4z"/>
+<path class="d" style="animation-delay:-0.8s" fill="#b18cff" d="M72 12h4v4h-4z"/>
+<path class="d" style="animation-delay:-1.2s" fill="#b18cff" d="M116 684h4v4h-4z"/>
+<path class="d" style="animation-delay:-2.5s" fill="#8fe0b4" d="M108 2216h4v4h-4z"/>
+<path class="d" style="animation-delay:-3.9s" fill="#b18cff" d="M104 2836h4v4h4v4h-4v4h-4v-4h-4v-4h4z"/>
+<path class="d" style="animation-delay:-0.7s" fill="#ff9ec4" d="M16 1484h4v4h-4z"/>
+<path class="d" style="animation-delay:-1.3s" fill="#b18cff" d="M80 1088h4v4h-4z"/>
+<path class="d" style="animation-delay:-2.8s" fill="#8fe0b4" d="M8 2448h4v4h-4z"/>
+<path class="d" style="animation-delay:-2.8s" fill="#ff9ec4" d="M192 1260h4v4h4v4h-4v4h-4v-4h-4v-4h4z"/>
+<path class="d" style="animation-delay:-3.9s" fill="#ff8a4c" d="M96 240h4v4h-4z"/>
+<path class="d" style="animation-delay:-3.4s" fill="#ff8a4c" d="M16 3076h4v4h-4z"/>
+<path class="d" style="animation-delay:-1.5s" fill="#ff9ec4" d="M16 2256h4v4h-4z"/>
+<path class="d" style="animation-delay:-2.8s" fill="#b18cff" d="M16 1860h4v4h4v4h-4v4h-4v-4h-4v-4h4z"/>
+<path class="d" style="animation-delay:-3.7s" fill="#b18cff" d="M108 492h4v4h-4z"/>
+<path class="d" style="animation-delay:-1.4s" fill="#9cc8ff" d="M244 1416h4v4h-4z"/>
+<path class="d" style="animation-delay:-0.4s" fill="#ff9ec4" d="M276 1032h4v4h-4z"/>
+<path class="d" style="animation-delay:-0.8s" fill="#b18cff" d="M28 1780h4v4h4v4h-4v4h-4v-4h-4v-4h4z"/>
+<path class="d" style="animation-delay:-1.1s" fill="#ff8a4c" d="M192 612h4v4h-4z"/>
+<path class="d" style="animation-delay:-2.7s" fill="#ff8a4c" d="M284 384h4v4h-4z"/>
+<path class="d" style="animation-delay:-2.9s" fill="#b18cff" d="M164 1988h4v4h-4z"/>
+<path class="d" style="animation-delay:-3.7s" fill="#9cc8ff" d="M52 2468h4v4h4v4h-4v4h-4v-4h-4v-4h4z"/>
+<path class="d" style="animation-delay:-2.6s" fill="#ff9ec4" d="M184 1032h4v4h-4z"/>
+<path class="d" style="animation-delay:-3.4s" fill="#ff8a4c" d="M24 2028h4v4h-4z"/>
+<path class="d" style="animation-delay:-1.7s" fill="#b18cff" d="M216 444h4v4h-4z"/>
+<path class="d" style="animation-delay:-3.4s" fill="#9cc8ff" d="M84 1864h4v4h4v4h-4v4h-4v-4h-4v-4h4z"/>
+<path class="d" style="animation-delay:-1.6s" fill="#ff9ec4" d="M148 1200h4v4h-4z"/>
+<path class="d" style="animation-delay:-3.3s" fill="#ff9ec4" d="M80 468h4v4h-4z"/>
+<path class="d" style="animation-delay:-3.7s" fill="#8fe0b4" d="M280 740h4v4h-4z"/>
+<path class="d" style="animation-delay:-0.3s" fill="#ff8a4c" d="M292 2064h4v4h4v4h-4v4h-4v-4h-4v-4h4z"/>
+<path class="d" style="animation-delay:-1.5s" fill="#ff8a4c" d="M24 3116h4v4h-4z"/>
+<path class="d" style="animation-delay:-2.9s" fill="#8fe0b4" d="M140 3160h4v4h-4z"/>
+<path class="d" style="animation-delay:-2.3s" fill="#b18cff" d="M180 2668h4v4h-4z"/>
+<path class="d" style="animation-delay:-1.3s" fill="#ff8a4c" d="M292 3176h4v4h4v4h-4v4h-4v-4h-4v-4h4z"/>
+<path class="d" style="animation-delay:-3.3s" fill="#ff8a4c" d="M148 1904h4v4h-4z"/>
+<path class="d" style="animation-delay:-1.4s" fill="#ff9ec4" d="M184 3028h4v4h-4z"/>
+<path class="d" style="animation-delay:-0.8s" fill="#b18cff" d="M80 2176h4v4h-4z"/>
+<path class="d" style="animation-delay:-2.8s" fill="#ff8a4c" d="M196 1960h4v4h4v4h-4v4h-4v-4h-4v-4h4z"/>
+<path class="d" style="animation-delay:-3.1s" fill="#9cc8ff" d="M220 708h4v4h-4z"/>
+<path class="d" style="animation-delay:-1.2s" fill="#ff9ec4" d="M272 2732h4v4h-4z"/>
+<path class="d" style="animation-delay:-0.8s" fill="#b18cff" d="M144 2956h4v4h-4z"/>
+<path class="d" style="animation-delay:-0.7s" fill="#8fe0b4" d="M104 904h4v4h4v4h-4v4h-4v-4h-4v-4h4z"/>
+<path class="d" style="animation-delay:-1.3s" fill="#b18cff" d="M32 552h4v4h-4z"/>
+<path class="d" style="animation-delay:-1.7s" fill="#b18cff" d="M104 2252h4v4h-4z"/>
+<path class="d" style="animation-delay:-1.0s" fill="#b18cff" d="M44 2424h4v4h-4z"/>
+<path class="d" style="animation-delay:-1.6s" fill="#ff8a4c" d="M200 8h4v4h4v4h-4v4h-4v-4h-4v-4h4z"/>
+<path class="d" style="animation-delay:-1.5s" fill="#9cc8ff" d="M64 2828h4v4h-4z"/>
+<path class="d" style="animation-delay:-1.4s" fill="#9cc8ff" d="M156 2240h4v4h-4z"/>
+<path class="d" style="animation-delay:-3.3s" fill="#ff9ec4" d="M72 1724h4v4h-4z"/>
+<path class="d" style="animation-delay:-0.6s" fill="#ff9ec4" d="M284 1520h4v4h4v4h-4v4h-4v-4h-4v-4h4z"/>
+<path class="d" style="animation-delay:-3.8s" fill="#ff9ec4" d="M200 2316h4v4h-4z"/>
+<path class="d" style="animation-delay:-1.4s" fill="#b18cff" d="M76 2500h4v4h-4z"/>
+<path class="d" style="animation-delay:-1.3s" fill="#b18cff" d="M8 1572h4v4h-4z"/>
+<path class="d" style="animation-delay:-2.5s" fill="#ff8a4c" d="M288 584h4v4h4v4h-4v4h-4v-4h-4v-4h4z"/>
+<path class="d" style="animation-delay:-2.0s" fill="#b18cff" d="M224 1776h4v4h-4z"/>
+<path class="d" style="animation-delay:-1.5s" fill="#ff9ec4" d="M252 2908h4v4h-4z"/>
+<path class="d" style="animation-delay:-1.0s" fill="#9cc8ff" d="M88 2448h4v4h-4z"/>
+<path class="d" style="animation-delay:-0.1s" fill="#ff9ec4" d="M156 592h4v4h4v4h-4v4h-4v-4h-4v-4h4z"/>
+<path class="d" style="animation-delay:-0.2s" fill="#ff8a4c" d="M232 1012h4v4h-4z"/>
+<path class="d" style="animation-delay:-1.0s" fill="#ff8a4c" d="M280 2300h4v4h-4z"/>
+<path class="d" style="animation-delay:-3.4s" fill="#ff8a4c" d="M132 2012h4v4h-4z"/>
+<path class="d" style="animation-delay:-3.5s" fill="#8fe0b4" d="M252 2128h4v4h4v4h-4v4h-4v-4h-4v-4h4z"/>
+<path class="d" style="animation-delay:-1.2s" fill="#b18cff" d="M68 72h4v4h-4z"/>
+<path class="d" style="animation-delay:-2.9s" fill="#ff8a4c" d="M180 2520h4v4h-4z"/>
+<path class="d" style="animation-delay:-1.4s" fill="#ff8a4c" d="M20 1908h4v4h-4z"/>
+<path class="d" style="animation-delay:-1.0s" fill="#b18cff" d="M76 156h4v4h4v4h-4v4h-4v-4h-4v-4h4z"/>
+<path class="d" style="animation-delay:-1.7s" fill="#b18cff" d="M284 788h4v4h-4z"/>
+<path class="d" style="animation-delay:-2.8s" fill="#9cc8ff" d="M224 2444h4v4h-4z"/>
+<path class="d" style="animation-delay:-1.6s" fill="#ff9ec4" d="M252 1584h4v4h-4z"/>
+<path class="d" style="animation-delay:-3.3s" fill="#ff9ec4" d="M112 1220h4v4h4v4h-4v4h-4v-4h-4v-4h4z"/>
+<path class="d" style="animation-delay:-2.3s" fill="#ff9ec4" d="M8 2852h4v4h-4z"/>
+<path class="d" style="animation-delay:-0.7s" fill="#b18cff" d="M248 1280h4v4h-4z"/>
+<path class="d" style="animation-delay:-2.9s" fill="#b18cff" d="M284 204h4v4h-4z"/>
+<path class="d" style="animation-delay:-2.7s" fill="#b18cff" d="M148 356h4v4h4v4h-4v4h-4v-4h-4v-4h4z"/>
+<path class="d" style="animation-delay:-1.7s" fill="#8fe0b4" d="M20 1372h4v4h-4z"/>
+<path class="d" style="animation-delay:-2.5s" fill="#b18cff" d="M68 508h4v4h-4z"/>
+<path class="d" style="animation-delay:-3.7s" fill="#8fe0b4" d="M76 1204h4v4h-4z"/>
+</svg>
