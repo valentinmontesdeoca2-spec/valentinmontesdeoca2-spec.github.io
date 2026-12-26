@@ -84,11 +84,15 @@ const PROYECTOS = [
     repo: "velyra-releases",
     versiones: [
       {
-        v: "0.1.4", fecha: "2026-12-26", archivo: "Velyra_0.1.4_x64-setup.exe", bytes: 6955288,
+        v: "0.1.5", fecha: "2026-12-26T10:09", archivo: "Velyra_0.1.5_x64-setup.exe", bytes: 6964625,
+        notas: "Busca versiones nuevas también mientras está abierta, no sólo al arrancar.\nEspera a que no la estés usando antes de actualizarse.\nGuarda en tu PC un registro de errores, que no se envía a ningún lado.",
+      },
+      {
+        v: "0.1.4", fecha: "2026-12-26T09:46", archivo: "Velyra_0.1.4_x64-setup.exe", bytes: 6955288,
         notas: "Un solo botón revisa toda la PC: amenazas, protección, programas viejos, archivos que sobran, inicio y privacidad.\nProtección contra ransomware, se prende y se apaga desde la app.",
       },
       {
-        v: "0.1.3", fecha: "2026-12-26", archivo: "Velyra_0.1.3_x64-setup.exe", bytes: 6940723,
+        v: "0.1.3", fecha: "2026-12-26T08:59", archivo: "Velyra_0.1.3_x64-setup.exe", bytes: 6940723,
         notas: "Actualiza los programas que tenés instalados.\nMuestra el espacio de todos los discos.\nBusca controladores nuevos en Windows Update.\nInterruptores para funciones de Windows, como la captura de juegos y las transparencias.",
       },
       {
@@ -126,10 +130,11 @@ const PROYECTOS = [
     estado: "Disponible",
     texto: "Un lienzo para practicar dibujo: seguís las guías trazo por trazo y la app te puntúa los ejercicios.",
     detalles: [
-      "Lecciones de cabeza, pelo y ojos con estilo manhwa",
-      "Ejercicios de líneas, círculos y elipses con puntaje",
+      "Ocho lecciones con estilo manhwa, de la cabeza a la mano",
+      "Ejercicios con puntaje y progreso guardado",
+      "Poses con cronómetro",
       "Seis pinceles, estabilizador de trazo y simetría",
-      "Capas y ajustes de color",
+      "Capas, lazo, licuar y ajustes de color",
       "Imagen de referencia para calcar o copiar",
     ],
     capturas: [
@@ -139,10 +144,14 @@ const PROYECTOS = [
       ["dibuneko-head", "Lección de cabeza de frente"],
       ["dibuneko-circle", "Ejercicio de círculos"],
     ],
-    aviso: "Es una versión temprana, para Windows con Microsoft Edge. Descomprimí el archivo y abrí Dibuneko.exe. Como no está firmado, Windows puede mostrar un aviso. El dibujo se guarda solo y se puede exportar como PNG.",
+    aviso: "Es una versión temprana, para Windows con Microsoft Edge. Descomprimí el archivo y abrí Dibuneko.exe. Como no está firmado, Windows puede mostrar un aviso. El dibujo se guarda solo y se puede exportar como PNG. Para actualizar, reemplazá la carpeta anterior.",
     repo: "dibuneko-releases",
     versiones: [
-      { v: "0.1.0", fecha: "2026-12-26", archivo: "Dibuneko-0.1.0-windows.zip", bytes: 60491, notas: "Primera versión pública, todavía muy temprana.\nTres lecciones paso a paso: cabeza, pelo y ojo.\nEjercicios de líneas, círculos y elipses con puntaje." },
+      {
+        v: "0.2.0", fecha: "2026-12-26T09:58", archivo: "Dibuneko-0.2.0-windows.zip", bytes: 88693,
+        notas: "Cinco lecciones nuevas: nariz, boca, cabeza en 3/4, cuerpo y mano.\nCuatro ejercicios nuevos, progreso guardado y poses con cronómetro.\nLazo para mover, girar y escalar, y licuar para corregir formas.\nRehacer, duplicar y combinar capas, y lienzos de distintos tamaños.\nCopias de seguridad con todas las capas y video del proceso.\nCorregido: empezar un ejercicio ya no borra la capa activa.",
+      },
+      { v: "0.1.0", fecha: "2026-12-26T03:26", archivo: "Dibuneko-0.1.0-windows.zip", bytes: 60491, notas: "Primera versión pública, todavía muy temprana.\nTres lecciones paso a paso: cabeza, pelo y ojo.\nEjercicios de líneas, círculos y elipses con puntaje." },
     ],
   },
   {
