@@ -1,7 +1,7 @@
 // Todo lo que muestra la web sale de este archivo. Para sumar un proyecto, copiá un bloque y cambiá los datos.
 
-const SITIO = "https://valentinmontesdeoca2-spec.github.io";
-const GITHUB = "https://github.com/valentinmontesdeoca2-spec";
+const SITIO = "https://vjaeden.github.io";
+const GITHUB = "https://github.com/vjaeden";
 
 // Pegá acá tus enlaces para donar, por ejemplo: { nombre: "Cafecito", url: "https://cafecito.app/tu-usuario" }
 const DONACIONES = [];
