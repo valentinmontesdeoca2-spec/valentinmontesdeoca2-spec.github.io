@@ -84,6 +84,14 @@ const PROYECTOS = [
     repo: "velyra-releases",
     versiones: [
       {
+        v: "0.1.4", fecha: "2026-12-26", archivo: "Velyra_0.1.4_x64-setup.exe", bytes: 6955288,
+        notas: "Un solo botón revisa toda la PC: amenazas, protección, programas viejos, archivos que sobran, inicio y privacidad.\nProtección contra ransomware, se prende y se apaga desde la app.",
+      },
+      {
+        v: "0.1.3", fecha: "2026-12-26", archivo: "Velyra_0.1.3_x64-setup.exe", bytes: 6940723,
+        notas: "Actualiza los programas que tenés instalados.\nMuestra el espacio de todos los discos.\nBusca controladores nuevos en Windows Update.\nInterruptores para funciones de Windows, como la captura de juegos y las transparencias.",
+      },
+      {
         v: "0.1.2", fecha: "2026-12-14", archivo: "Velyra_0.1.2_x64-setup.exe", bytes: 6917190,
         notas: "Las actualizaciones se instalan en silencio: el instalador ya no pregunta el idioma.",
       },

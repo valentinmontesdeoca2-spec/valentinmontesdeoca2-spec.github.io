@@ -561,16 +561,26 @@ addEventListener('resize', viajar);
 new IntersectionObserver(([e]) => $('escena').classList.toggle('quieta', !e.isIntersecting)).observe($('inicio'));
 
 // Versiones nuevas directo de GitHub; si falla, queda la copia de proyectos.js.
-// shortcut: trae las últimas 30 versiones y GitHub permite 60 consultas por hora por visitante; paginar o cachear si se queda corto.
+// GitHub permite 60 consultas por hora por conexión: la respuesta se guarda 10 minutos en el navegador.
+// shortcut: trae las últimas 30 versiones; paginar si se queda corto.
 Promise.allSettled(PROYECTOS.filter(p => p.repo).map(async p => {
-  const r = await fetch(`https://api.github.com/repos/${GITHUB.split('/').pop()}/${p.repo}/releases`);
-  if (!r.ok) return;
-  const vs = (await r.json()).flatMap(x => {
-    const a = x.assets.find(a => /\.(exe|zip)$/.test(a.name));
-    if (!a || x.draft || x.prerelease) return [];
-    const v = x.tag_name.replace(/^v/, '');
-    return [{ v, fecha: x.published_at.slice(0, 10), archivo: a.name, bytes: a.size, notas: p.versiones.find(o => o.v === v)?.notas || x.body }];
-  });
+  const clave = 'versiones-' + p.repo;
+  let guardado, nuevo;
+  try { guardado = JSON.parse(localStorage.getItem(clave)); } catch {}
+  if (!(Date.now() - guardado?.hora < 6e5)) {
+    const r = await fetch(`https://api.github.com/repos/${GITHUB.split('/').pop()}/${p.repo}/releases`).catch(() => {});
+    if (r?.ok) {
+      nuevo = (await r.json()).flatMap(x => {
+        const a = x.assets.find(a => /\.(exe|zip)$/.test(a.name));
+        if (!a || x.draft || x.prerelease) return [];
+        return [{ v: x.tag_name.replace(/^v/, ''), fecha: x.published_at.slice(0, 10), archivo: a.name, bytes: a.size, notas: x.body }];
+      });
+      try { localStorage.setItem(clave, JSON.stringify({ hora: Date.now(), vs: nuevo })); } catch {}
+    }
+  }
+  // Lo guardado no puede tapar una versión que la página ya trae.
+  if (!nuevo && !guardado?.vs.some(o => o.v === p.versiones[0].v)) return;
+  const vs = (nuevo || guardado.vs).map(o => ({ ...o, notas: p.versiones.find(q => q.v === o.v)?.notas || o.notas }));
   // Sólo se redibuja si hay algo distinto, para no cortar lo que la persona está haciendo.
   if (!vs.length || JSON.stringify(vs.map(v => v.v + v.bytes)) === JSON.stringify(p.versiones.map(v => v.v + v.bytes))) return;
   p.versiones = vs;
