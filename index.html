@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jaeden</title>
 <meta name="claude:search" content="Sitio personal de juegos en pixel art y programas para Windows. Cada proyecto tiene su página con capturas, detalles y notas de parches, y los publicados se descargan. Fondo violeta oscuro con un templo en pixel art y dos luchadoras animadas. Portfolio, página de descargas, changelog.">
-<meta name="description" content="Programas para Windows y juegos en pixel art: descargas, novedades y enlaces a GitHub.">
+<meta name="description" content="Programas para Windows y juegos en pixel art: descargas, novedades y enlaces a GitHub">
 <meta property="og:title" content="Jaeden: juegos, programas y páginas">
-<meta property="og:description" content="Las aplicaciones, juegos y páginas que voy armando, con capturas y notas de cada versión.">
+<meta property="og:description" content="Las aplicaciones, juegos y páginas que voy armando, con capturas y notas de cada versión">
 <meta property="og:image" content="https://valentinmontesdeoca2-spec.github.io/img/portada.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#120d1b">
@@ -24,7 +24,7 @@ h1,h2,h3{font-family:"Pixelify Sans",Figtree,sans-serif;font-weight:600;line-hei
 h1{font-size:clamp(38px,5vw,60px)}
 h2{font-size:clamp(32px,3.6vw,44px)}
 h3{font:700 25px/1.15 Figtree,system-ui,sans-serif;letter-spacing:-.01em}
-p{margin:0;text-wrap:pretty}
+p{margin:0;text-wrap:pretty;white-space:pre-line}
 svg{width:20px;height:20px;fill:currentColor;flex:none}
 :focus-visible{outline:3px solid var(--fire);outline-offset:3px;border-radius:4px}
 .skip{position:absolute;left:-999px;z-index:9;background:var(--ink);color:var(--bg);padding:12px}
@@ -109,15 +109,14 @@ dt{color:var(--soft)}dd{margin:0;font-weight:500}
 .log{list-style:none;margin:0;padding:0}
 .log li{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:8px 28px;padding:22px 0;border-top:1px solid var(--line);align-items:start}
 time{color:var(--soft);padding-top:3px}
-.log p{white-space:pre-line;color:#ddd3e8;margin-top:8px;max-width:64ch}
+.log p{color:#ddd3e8;margin-top:8px;max-width:64ch}
 .log h3{font-size:20px}
 
-.don{position:relative;background:#0f1a22 url(img/bosque.png) center 62%/cover;image-rendering:pixelated;min-height:520px;display:flex;align-items:center;overflow:hidden}
-.don::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0d121cf2 20%,#0d121c99 50%,#0d121c22)}
+.don{position:relative;background:#0f1a22 url(img/bosque.png) center 62%/cover;image-rendering:pixelated;min-height:640px;display:flex;align-items:center;overflow:hidden}
+.don::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0d121cf2 25%,#0d121c00 65%)}
 .don .in{position:relative;width:100%}
 .don .t{max-width:480px;display:grid;gap:18px}
 .don .t p{color:#dfe6ee}
-.don img{position:absolute;right:4%;bottom:-120px;width:320px}
 
 footer{padding:32px var(--gap);display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center;color:var(--soft)}
 footer a{display:inline-flex;align-items:center;min-height:44px}
@@ -151,9 +150,8 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
   .grid,.shots{grid-template-columns:minmax(0,1fr)}
   .side b{display:none}
   nav{flex:1;justify-content:space-between}nav a{padding:0 8px;font-size:15px}
-  .don{align-items:start;padding-bottom:230px}
-  .don::before{background:linear-gradient(#0d121cf2 45%,#0d121c33)}
-  .don img{width:200px;bottom:-215px;right:0}
+  .don{align-items:start;background-position:82% 0}.don .in{margin-top:0}
+  .don::before{background:linear-gradient(#0d121cf2 40%,#0d121c00 75%)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -178,7 +176,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
     <div class="scene" role="img" aria-label="Akane y Sumire, las luchadoras de Hellblossom, frente a frente en un templo de noche"><div class="f akane"></div><div class="f sumire"></div></div>
     <div class="hi">
       <h1>¡Buenas, soy Jaeden!</h1>
-      <p>Acá vas a encontrar las aplicaciones, juegos y páginas que vaya armando.</p>
+      <p>Acá vas a encontrar las aplicaciones, juegos y páginas que vaya armando</p>
       <p>Muchas gracias por probarlas :D</p>
       <div class="row">
         <a class="btn fire" href="#proyectos">Ver proyectos</a>
@@ -193,17 +191,17 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
   </div></section>
 
   <section id="novedades"><div class="in">
-    <div class="top"><h2>Novedades</h2><p>Qué cambió en cada versión, con lo más nuevo arriba.</p></div>
+    <div class="top"><h2>Novedades</h2><p>Qué cambió en cada versión, con lo más nuevo arriba</p></div>
     <div id="log"></div>
   </div></section>
 
   <section class="don" id="donar"><div class="in">
     <div class="t">
       <h2>¿Me das una mano?</h2>
-      <p>Todo lo que podés bajar es gratis. Si algo te gustó o querés ver terminado un juego, una donación ayuda un montón.</p>
+      <p>Todo lo que podés bajar es gratis
+Si algo te gustó o querés ver terminado un juego, una donación ayuda un montón</p>
       <div class="row" id="pagos"></div>
     </div>
-    <img src="img/dragon.png" alt="El dragón de Azhrak" width="160" height="160">
   </div></section>
   </div>
 </main>
@@ -218,6 +216,8 @@ const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt()};`);
 const flecha = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 2l7 6-7 6z"/></svg>';
 const bajar = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M7 1h2v6h3l-4 4-4-4h3zM2 13h12v2H2z"/></svg>';
 const gh = $('gh').querySelector('svg').outerHTML;
+// Cada oración va en su renglón y sin punto; los puntos de versiones y direcciones no se tocan.
+const renglones = t => t.replace(/\.(\s+|$)/g, '\n').trim();
 const mb = b => (b / 1e6).toLocaleString('es-AR', { maximumFractionDigits: b < 1e7 ? 1 : 0 }) + ' MB';
 const dia = f => new Date(f + 'T00:00Z').toLocaleDateString('es-AR', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 const enlace = (p, v) => `${GITHUB}/${p.repo}/releases/download/v${encodeURIComponent(v.v)}/${encodeURIComponent(v.archivo)}`;
@@ -242,12 +242,12 @@ const tarjeta = p => `<article class="card">
     ${tipo(p)}
     <div class="body">
       ${cabeza(p, 'h3')}
-      <p>${p.texto}</p>
+      <p>${renglones(p.texto)}</p>
       <div class="row">${bajada(p)}<a class="btn" href="#${p.id}" aria-label="Ver más de ${p.nombre}">Ver más</a></div>
     </div></article>`;
 
 const novedad = ({ p, v }) => `<li><time datetime="${v.fecha}">${dia(v.fecha)}</time>
-  <div><h3><a href="#${p.id}">${p.nombre} ${esc(v.v)}</a></h3><p>${esc(v.notas || 'Sin notas para esta versión.')}</p></div>
+  <div><h3><a href="#${p.id}">${p.nombre} ${esc(v.v)}</a></h3><p>${renglones(esc(v.notas || 'Sin notas para esta versión'))}</p></div>
   <a class="btn" href="${enlace(p, v)}" aria-label="Descargar ${p.nombre} ${esc(v.v)}">${bajar}Descargar</a></li>`;
 
 const ficha = p => {
@@ -256,17 +256,17 @@ const ficha = p => {
     <a class="back" href="#proyectos">Volver a los proyectos</a>
     ${tipo(p)}
     ${cabeza(p, 'h1')}
-    <p class="lead">${p.texto}</p>
+    <p class="lead">${renglones(p.texto)}</p>
     <div class="row">${botones(p)}</div>
     <div class="shots">${p.capturas.map(([f, t]) => `<figure><a href="img/capturas/${f}.jpg"><img src="img/capturas/${f}.jpg" alt="${t}"></a><figcaption>${t}</figcaption></figure>`).join('')}</div>
     <div class="cols">
       <div><h2>Qué tiene</h2><ul>${p.detalles.map(d => `<li>${d}</li>`).join('')}</ul></div>
       ${p.controles ? `<div><h2>Controles</h2><dl>${p.controles.map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl></div>` : ''}
-      <div><h2>Para tener en cuenta</h2><p class="note">${p.aviso}</p></div>
+      <div><h2>Para tener en cuenta</h2><p class="note">${renglones(p.aviso)}</p></div>
     </div>
     ${notas ? `<h2>${p.versiones ? 'Notas de parches' : 'Avances'}</h2><ol class="log">${p.versiones
       ? notas.map(v => novedad({ p, v })).join('')
-      : notas.map(a => `<li><time datetime="${a.fecha}">${dia(a.fecha)}</time><p>${a.notas}</p></li>`).join('')}</ol>` : ''}
+      : notas.map(a => `<li><time datetime="${a.fecha}">${dia(a.fecha)}</time><p>${renglones(a.notas)}</p></li>`).join('')}</ol>` : ''}
   </div>`;
 };
 
@@ -295,7 +295,7 @@ const pintar = () => {
 $('gh').href = GITHUB;
 $('pagos').innerHTML = DONACIONES.length
   ? DONACIONES.map(d => `<a class="btn fire" href="${d.url}">${d.nombre}</a>`).join('')
-  : '<p><b>Las donaciones todavía no están abiertas.</b></p>';
+  : '<p><b>Las donaciones todavía no están abiertas</b></p>';
 pintar();
 addEventListener('hashchange', ir);
 if (location.hash) ir();
