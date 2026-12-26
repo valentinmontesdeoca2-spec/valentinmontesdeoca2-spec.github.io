@@ -1,5 +1,6 @@
 // Todo lo que muestra la web sale de este archivo. Para sumar un proyecto, copiá un bloque y cambiá los datos.
 
+const SITIO = "https://valentinmontesdeoca2-spec.github.io";
 const GITHUB = "https://github.com/valentinmontesdeoca2-spec";
 
 // Pegá acá tus enlaces para donar, por ejemplo: { nombre: "Cafecito", url: "https://cafecito.app/tu-usuario" }
@@ -8,14 +9,16 @@ const DONACIONES = [];
 // "capturas" son archivos de img/capturas con su descripción. "avances" son novedades de un proyecto que todavía no tiene versiones.
 // "repo" es el repositorio público con las descargas: la web lee de ahí las versiones nuevas sola.
 // "versiones" es la copia que se muestra si GitHub no responde. Sus notas reemplazan a las de GitHub para esa versión.
+// Cada proyecto usa también img/tarjetas/<id>.jpg (1200x675) y un ícono cuadrado de img/iconos.
+// Después de sumar o renombrar un proyecto, corré "node compartir.mjs" para crear su vista previa al compartir.
 const PROYECTOS = [
   {
     id: "azhrak",
+    icono: "azhrak.png",
     tipo: "Juego",
     nombre: "Azhrak",
     lema: "El dragón de cristal",
     estado: "Disponible",
-    imagen: "img/capturas/azhrak-2.jpg",
     texto: "Un joven dragón despierta en un mundo cubierto de ceniza. Explorá sus regiones salvajes y desafiá a cada guardián.",
     detalles: ["Doce regiones en pixel art, cada una con su guardián", "Zarpazos, rayos y rugidos", "Esencias que hacen más fuerte a tu dragón", "El avance se guarda solo"],
     capturas: [
@@ -37,12 +40,11 @@ const PROYECTOS = [
   },
   {
     id: "velyra",
+    icono: "velyra.svg",
     tipo: "Programa",
     nombre: "Velyra",
     lema: "Centro de seguridad y optimizador para Windows",
     estado: "Disponible",
-    imagen: "img/capturas/velyra-inicio.jpg",
-    icono: "img/velyra.svg",
     texto: "Muestra cómo está protegida tu PC, analiza archivos, limpia los que sobran y controla qué programas arrancan con Windows.",
     detalles: [
       "Puntaje de seguridad con lecturas reales de Windows y Microsoft Defender",
@@ -71,11 +73,11 @@ const PROYECTOS = [
   },
   {
     id: "dreamash",
+    icono: "dreamash.png",
     tipo: "Página",
     nombre: "DreamAsh",
     lema: "Tu universo de anime y manga, en comunidad",
     estado: "En línea",
-    imagen: "img/dreamash.jpg",
     texto: "Registrá lo que ves y leés, puntuá, escribí reseñas y descubrí qué mira la comunidad.",
     detalles: ["Listas de anime y manga", "Puntajes y reseñas", "Perfiles para seguir a otras personas"],
     capturas: [
@@ -87,12 +89,11 @@ const PROYECTOS = [
   },
   {
     id: "dibuneko",
+    icono: "dibuneko.svg",
     tipo: "Programa",
     nombre: "Dibuneko",
     lema: "Dibujo guiado, paso a paso",
     estado: "Disponible",
-    imagen: "img/capturas/dibuneko-hair.jpg",
-    icono: "img/dibuneko.svg",
     texto: "Un lienzo para practicar dibujo: seguís las guías trazo por trazo y la app te puntúa los ejercicios.",
     detalles: [
       "Lecciones de cabeza, pelo y ojos con estilo manhwa",
@@ -102,6 +103,7 @@ const PROYECTOS = [
       "Imagen de referencia para calcar o copiar",
     ],
     capturas: [
+      ["dibuneko-terminado", "Un retrato hecho en Dibuneko"],
       ["dibuneko-hair", "Lección de pelo"],
       ["dibuneko-eye", "Lección de ojo"],
       ["dibuneko-head", "Lección de cabeza de frente"],
@@ -115,12 +117,11 @@ const PROYECTOS = [
   },
   {
     id: "hellblossom",
+    icono: "hellblossom.png",
     tipo: "Juego",
     nombre: "Hellblossom",
     lema: "Juego de pelea 2D",
     estado: "En desarrollo",
-    imagen: "img/azotea.png",
-    logo: "img/hellblossom.png",
     texto: "Pixel art con el ritmo de los clásicos de los 90, combos largos y súper ataques. Recién empieza, así que falta bastante.",
     detalles: ["Golpes, efectos y súper propios para cada personaje", "Dos escenarios animados: el templo y la azotea", "Un jugador contra la máquina"],
     capturas: [
@@ -134,15 +135,15 @@ const PROYECTOS = [
   },
   {
     id: "emite",
+    icono: "emite.svg",
     tipo: "Programa",
     nombre: "Emite",
     lema: "Transmití a varias plataformas a la vez",
     estado: "En desarrollo",
-    imagen: "img/capturas/emite-principal.jpg",
     texto: "Una alternativa liviana a OBS para Windows: codifica una sola vez y envía el directo a todas tus plataformas.",
     detalles: ["Twitch, YouTube, Kick y cualquier destino RTMP", "Escenas con cámara, ventanas, imágenes, texto y chat", "Los chats de tus plataformas, juntos", "Formato vertical para TikTok, Shorts e Instagram"],
     capturas: [
-      ["emite-principal", "Pantalla principal"],
+      ["emite-principal", "Pantalla principal, con una imagen de Azhrak de ejemplo"],
       ["emite-ajustes", "Ajustes de captura"],
       ["emite-compacto", "Ventana chica con el mezclador compacto"],
     ],
@@ -154,11 +155,11 @@ const PROYECTOS = [
   },
   {
     id: "asset-monitor",
+    icono: "asset-monitor.svg",
     tipo: "Programa",
     nombre: "Asset Monitor",
     lema: "Control de marcas en transmisiones en vivo",
     estado: "Uso privado",
-    imagen: "img/capturas/asset-monitor-1.jpg",
     texto: "Mirá varias transmisiones a la vez, capturá cada publicidad cuando aparece y llevá la planilla al día.",
     detalles: [
       "YouTube, Twitch, Huya y Douyu en un mismo panel",
