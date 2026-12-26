@@ -61,6 +61,32 @@ const PROYECTOS = [
     aviso: "El arte y las animaciones todavía pueden cambiar.",
   },
   {
+    id: "dau-house",
+    icono: "dau-house.png",
+    tipo: "Juego",
+    nombre: "Dau House",
+    lema: "Terror en primera persona",
+    estado: "Disponible",
+    texto: "Una noche de birras con amigos, en una casa con gráficos de los 90. Cuanto más tomás, más cosas raras pasan.",
+    detalles: ["Una casa entera para recorrer, con patio y pileta", "Ocho amigos y un perro, con charlas que cambian durante la noche", "Minijuegos y acertijos entre birra y birra", "Lo paranormal aumenta con cada birra"],
+    capturas: [
+      ["dau-house-1", "El comedor, con la noche recién empezada"],
+      ["dau-house-2", "Las birras de la cocina"],
+      ["dau-house-3", "El patio, con la parrilla y la pileta"],
+      ["dau-house-4", "La pieza de las compus"],
+      ["dau-house-5", "El pasillo que lleva al baño"],
+    ],
+    controles: [["Moverse", "W A S D"], ["Mirar", "Mouse"], ["Usar, hablar y seguir", "E"], ["Señalar a alguien", "F"], ["Botones de los minijuegos", "1 2 3 4"], ["Pantalla completa", "F11"], ["Soltar el mouse", "Esc"]],
+    aviso: "Para Windows de 64 bits con teclado y mouse, en español. Tiene sustos, muertes, alcohol y otras drogas, así que no es para chicos. Descomprimí toda la carpeta y abrí DauHouse.exe. Como no está firmado, Windows puede mostrar un aviso. No guarda la partida: se juega de una sentada. Los gráficos, los textos y el código se hicieron con ayuda de IA.",
+    repo: "dau-house-releases",
+    versiones: [
+      {
+        v: "1.0.0", fecha: "2026-12-26T22:30", archivo: "DauHouse-1.0.0-windows.zip", bytes: 86314148,
+        notas: "Primera versión pública.\nMejor de noche y con auriculares.",
+      },
+    ],
+  },
+  {
     id: "velyra",
     icono: "velyra.svg",
     tipo: "Programa",
